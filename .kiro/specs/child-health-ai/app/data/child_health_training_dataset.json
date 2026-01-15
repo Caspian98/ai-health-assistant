@@ -1,0 +1,1251 @@
+{
+  "metadata": {
+    "created_at": "2025-08-19T16:37:09.387236",
+    "total_samples": 205,
+    "intents": [
+      "learning_education",
+      "parent_guidance",
+      "emergency_child",
+      "nutrition_feeding",
+      "social_skills",
+      "safety_prevention",
+      "sleep_habits",
+      "puberty_changes",
+      "growth_development",
+      "behavior_psychology"
+    ],
+    "description": "儿童健康意图识别训练数据集"
+  },
+  "data": [
+    {
+      "text": "我家宝宝8个月了，还不会坐，是不是发育迟缓？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子身高比同龄人矮，需要补充什么营养吗？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "3岁孩子体重偏轻，怎么办？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝体重增长太快，会不会有问题？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子身高体重都在正常范围内吗？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝什么时候会走路？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子2岁了还不会说话，正常吗？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝精细动作发育慢怎么办？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子运动能力比同龄人差，需要训练吗？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝什么时候能自己吃饭？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝什么时候开始出牙是正常的？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子出牙晚是缺钙吗？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝长牙期间总是哭闹怎么办？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子什么时候开始换牙？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝牙齿长得不整齐需要矫正吗？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子12岁了还没有发育的迹象，正常吗？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "女儿胸部开始发育了，需要注意什么？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "儿子变声期声音很难听，会恢复吗？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子青春期长痘痘怎么办？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "青春期孩子长高很快，需要补充营养吗？",
+      "intent": "growth_development",
+      "intent_code": 1001,
+      "age_group": "all"
+    },
+    {
+      "text": "6个月宝宝可以添加什么辅食？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "宝宝不爱喝奶粉怎么办？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "母乳喂养到什么时候比较好？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "宝宝辅食过敏怎么办？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "断奶后宝宝营养够吗？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "孩子挑食不爱吃蔬菜怎么办？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "宝宝总是要吃零食，怎么控制？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "孩子不爱吃饭，每次都要追着喂？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "宝宝可以吃大人的饭菜吗？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "孩子爱吃甜食，会影响健康吗？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "孩子缺钙需要补充钙片吗？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "宝宝需要补充维生素D吗？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "孩子贫血需要吃什么补血？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "宝宝缺锌有什么表现？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "孩子营养不良怎么调理？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "宝宝对牛奶过敏，可以喝什么？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "孩子对鸡蛋过敏，怎么补充蛋白质？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "宝宝食物过敏有什么症状？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "如何预防宝宝食物过敏？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "孩子过敏体质饮食要注意什么？",
+      "intent": "nutrition_feeding",
+      "intent_code": 1002,
+      "age_group": "0-6"
+    },
+    {
+      "text": "孩子总是发脾气哭闹怎么办？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝分离焦虑严重，怎么缓解？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子很任性不听话怎么办？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝总是粘着妈妈，正常吗？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子情绪波动很大，怎么引导？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "3岁孩子很内向不爱说话，正常吗？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子胆小害怕，如何建立自信？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝很活泼好动，是多动症吗？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子太敏感容易哭，怎么办？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝性格很倔强，怎么教育？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子注意力不集中，是多动症吗？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝做事情没有耐心怎么办？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子上课总是走神，怎么提高专注力？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝玩玩具三分钟热度，正常吗？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "如何培养孩子的专注力？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子最近情绪低落，怎么办？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝总是说害怕，是心理问题吗？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子有强迫行为，需要看医生吗？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝自信心不足，怎么鼓励？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子有攻击性行为，怎么纠正？",
+      "intent": "behavior_psychology",
+      "intent_code": 1003,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝需要打哪些疫苗？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子疫苗接种时间表是什么？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝打疫苗后发烧正常吗？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子漏打了疫苗怎么办？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "疫苗有副作用吗？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "如何预防孩子溺水？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝学走路怎么防止摔伤？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子玩耍时如何避免意外？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "家里需要做哪些安全措施？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝爬高爬低很危险怎么办？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子误食了清洁剂怎么办？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝吃了不该吃的东西怎么处理？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "如何预防孩子误食药物？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "家里的危险物品怎么收纳？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝什么都往嘴里放怎么办？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "怎么教孩子防范陌生人？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "如何教孩子保护自己？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子独自在家安全吗？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "怎么给孩子进行安全教育？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子走失了怎么办？",
+      "intent": "safety_prevention",
+      "intent_code": 1004,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子不爱学习怎么办？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "如何培养孩子的学习兴趣？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "宝宝对什么都不感兴趣怎么办？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子学习没有动力，怎么激发？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "如何让孩子主动学习？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "如何培养孩子的阅读兴趣？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子数学成绩不好，怎么提高？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "宝宝语言发育慢，怎么训练？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子写字很难看，需要练习吗？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "如何提高孩子的表达能力？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "怎么选择适合孩子的兴趣班？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子学钢琴没兴趣，要坚持吗？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "宝宝几岁开始学画画比较好？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "如何发现孩子的天赋？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子兴趣太多，怎么选择？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子不适应新学校怎么办？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "宝宝不愿意上幼儿园，怎么引导？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子在学校被欺负了怎么办？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "如何帮助孩子适应集体生活？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子害怕老师怎么办？",
+      "intent": "learning_education",
+      "intent_code": 1005,
+      "age_group": "6-12"
+    },
+    {
+      "text": "宝宝晚上不睡觉怎么办？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子入睡困难，总是翻来覆去？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝半夜总是醒来哭闹？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子睡眠质量不好怎么改善？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝白天睡太多，晚上不睡？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "怎么建立良好的睡眠习惯？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子几点睡觉比较合适？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝需要睡多长时间？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "如何培养孩子独立睡觉？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子总是要人陪着睡怎么办？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝睡觉环境怎么布置？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子睡觉要不要开夜灯？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝和父母一起睡好吗？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子睡觉踢被子怎么办？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝睡觉房间温度多少合适？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子总是做噩梦，怎么缓解？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝睡觉打鼾正常吗？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子睡觉磨牙是什么原因？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝睡觉出汗多正常吗？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子有梦游现象怎么办？",
+      "intent": "sleep_habits",
+      "intent_code": 1006,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子不会分享玩具怎么办？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "宝宝很自私不愿意分享？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "如何教孩子学会合作？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子总是抢别人的东西？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "宝宝不懂得轮流等待怎么办？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "怎么教孩子与人交往？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子在学校没有朋友，怎么帮助他？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "宝宝害怕和其他小朋友玩？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子交朋友总是被拒绝？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "如何提高孩子的社交能力？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "如何教孩子懂礼貌？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "宝宝见人不打招呼怎么办？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子说话很粗鲁，怎么纠正？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "如何培养孩子的礼仪习惯？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "宝宝在公共场所大声喧哗？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "如何培养孩子的团队合作能力？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子不愿意参加集体活动？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "宝宝在团队中总是被忽视？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "如何提高孩子的领导力？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子在集体中很被动怎么办？",
+      "intent": "social_skills",
+      "intent_code": 1007,
+      "age_group": "6-12"
+    },
+    {
+      "text": "孩子进入青春期很叛逆怎么办？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "青春期孩子不听话，总是顶嘴？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "孩子变得很冷漠，不愿意沟通？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "青春期孩子情绪波动很大？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "孩子开始有自己的秘密，正常吗？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "女儿来月经了，需要注意什么？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "儿子开始变声了，这正常吗？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "孩子青春期长痘痘怎么办？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "青春期孩子体味重怎么办？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "孩子身体发育和同龄人不同步？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "如何与青春期的孩子沟通？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "孩子开始关注异性，怎么引导？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "青春期孩子自尊心很强？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "孩子对未来很迷茫怎么办？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "青春期孩子压力大，怎么缓解？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "怎么给孩子进行性教育？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "孩子问性相关问题怎么回答？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "如何预防青春期孩子早恋？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "孩子对性好奇，怎么正确引导？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "青春期性教育什么时候开始？",
+      "intent": "puberty_changes",
+      "intent_code": 1008,
+      "age_group": "12-18"
+    },
+    {
+      "text": "怎么建立良好的亲子关系？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子和我不亲近怎么办？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "如何增进与孩子的感情？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子总是和我对着干？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "怎么让孩子信任我？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子犯错了应该怎么教育？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "如何正确地批评孩子？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子不听话可以打吗？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "怎么给孩子设立规矩？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "如何平衡严格和宽松？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "如何鼓励孩子建立自信？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子失败了怎么安慰？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "如何表扬孩子才有效？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "怎么支持孩子的兴趣爱好？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子遇到挫折怎么引导？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "如何平衡工作和陪伴孩子？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "工作忙没时间陪孩子怎么办？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "怎么提高陪伴孩子的质量？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子总是要求陪伴怎么办？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "如何安排亲子时间？",
+      "intent": "parent_guidance",
+      "intent_code": 1009,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子发高烧39度怎么办？",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝突然发烧了，很急！",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子发烧抽搐了怎么办？",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝发烧不退，需要去医院吗？",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子高热惊厥怎么处理？",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝呼吸困难，很急！",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子哮喘发作了怎么办？",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝咳嗽得很厉害，喘不过气？",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子被东西卡住喉咙了！",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝呼吸急促，脸色发紫？",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子摔倒头部出血了！",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝被烫伤了，怎么处理？",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子手指被夹伤了，很严重！",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝从高处摔下来了！",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子被动物咬伤了怎么办？",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝误食了药片，怎么办？",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子喝了清洁剂，很危险！",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝吃了有毒的东西！",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子误食了大量维生素？",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝中毒了，症状很严重！",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子过敏反应很严重！",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝全身起疹子，很痒！",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子食物过敏，脸肿了！",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "宝宝过敏性休克怎么办？",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    },
+    {
+      "text": "孩子药物过敏，很严重！",
+      "intent": "emergency_child",
+      "intent_code": 1010,
+      "age_group": "all"
+    }
+  ]
+}

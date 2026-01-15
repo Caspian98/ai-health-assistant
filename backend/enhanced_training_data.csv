@@ -1,0 +1,61 @@
+text,intent,processed_text
+血压正常值是多少,info_general,血压 正常值 是 多少
+什么是高血压,info_general,什么 是 高血压
+糖尿病有哪些症状,info_general,糖尿病 有 哪些 症状
+正常心率范围,info_general,正常 心率 范围
+胆固醇标准值,info_general,胆固醇 标准值
+血糖正常范围是什么,info_general,血糖 正常 范围 是 什么
+高血脂的危害,info_general,高血脂 的 危害
+贫血的表现有哪些,info_general,贫血 的 表现 有 哪些
+甲状腺功能异常症状,info_general,甲状腺 功能 异常 症状
+肝功能指标含义,info_general,肝功能 指标 含义
+我想上传体检报告,report_upload,我 想 上传 体检 报告
+如何上传检查结果,report_upload,如何 上传 检查 结果
+上传报告,report_upload,上传 报告
+我有一份血常规报告,report_upload,我 有 一份 血常规 报告
+想要分析我的体检单,report_upload,想要 分析 我 的 体检 单
+帮我看看这个检查报告,report_upload,帮 我 看看 这个 检查报告
+我的化验单结果,report_upload,我 的 化验单 结果
+体检报告解读,report_upload,体检 报告 解读
+检查结果分析,report_upload,检查 结果 分析
+医院给的报告单,report_upload,医院 给 的 报告单
+糖尿病患者应该吃什么,advice_diet,糖尿病 患者 应该 吃 什么
+高血压饮食注意事项,advice_diet,高血压 饮食 注意事项
+降血脂的食物,advice_diet,降血脂 的 食物
+减肥期间吃什么好,advice_diet,减肥 期间 吃 什么 好
+心脏病人的饮食,advice_diet,心脏病 人 的 饮食
+高尿酸不能吃什么,advice_diet,高尿酸 不能 吃 什么
+贫血吃什么补血,advice_diet,贫血 吃 什么 补血
+胆固醇高的饮食禁忌,advice_diet,胆固醇 高 的 饮食 禁忌
+营养搭配建议,advice_diet,营养 搭配 建议
+健康食谱推荐,advice_diet,健康 食谱 推荐
+适合糖尿病的运动,advice_exercise,适合 糖尿病 的 运动
+高血压患者如何运动,advice_exercise,高血压 患者 如何 运动
+减肥运动计划,advice_exercise,减肥 运动 计划
+心脏病人能做什么运动,advice_exercise,心脏病 人能 做 什么 运动
+老年人适合的锻炼,advice_exercise,老年人 适合 的 锻炼
+颈椎病康复训练,advice_exercise,颈椎病 康复训练
+腰椎间盘突出运动,advice_exercise,腰椎间盘 突出 运动
+关节炎患者运动指导,advice_exercise,关节炎 患者 运动 指导
+产后恢复运动,advice_exercise,产后 恢复 运动
+办公室健身操,advice_exercise,办公室 健身操
+胸痛怎么办,urgent_symptom,胸痛 怎么办
+突然头晕,urgent_symptom,突然 头晕
+呼吸困难,urgent_symptom,呼吸困难
+高烧不退,urgent_symptom,高烧 不 退
+严重腹痛,urgent_symptom,严重 腹痛
+大量出血,urgent_symptom,大量 出血
+过敏反应严重,urgent_symptom,过敏反应 严重
+突然昏厥,urgent_symptom,突然 昏厥
+心跳过快,urgent_symptom,心跳 过快
+中暑症状,urgent_symptom,中暑 症状
+如何使用这个系统,system_help,如何 使用 这个 系统
+功能介绍,system_help,功能 介绍
+使用帮助,system_help,使用 帮助
+操作指南,system_help,操作 指南
+怎么查看历史记录,system_help,怎么 查看 历史记录
+如何修改个人信息,system_help,如何 修改 个人信息
+联系客服,system_help,联系 客服
+意见反馈,system_help,意见反馈
+账户设置,system_help,账户 设置
+隐私政策,system_help,隐私 政策

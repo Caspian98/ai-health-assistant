@@ -1,0 +1,305 @@
+{% extends "base.html" %}
+
+{% block title %}进度跟踪 - 儿童健康成长AI助手{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2><i class="fas fa-chart-line"></i> 进度跟踪</h2>
+            {% if child_info %}
+            <div class="d-flex align-items-center">
+                <span class="badge bg-info me-2">
+                    <i class="fas fa-user"></i> {{ child_info.name }}
+                </span>
+                <button type="button" class="btn btn-outline-secondary btn-sm" onclick="switchChild()">
+                    <i class="fas fa-exchange-alt"></i> 切换儿童
+                </button>
+            </div>
+            {% endif %}
+        </div>
+
+        {% if not child_info %}
+        <div class="alert alert-info">
+            <h5 class="alert-heading">
+                <i class="fas fa-info-circle"></i> 选择儿童档案
+            </h5>
+            <p>请先选择一个儿童档案以查看进度跟踪信息。</p>
+            <hr>
+            <a href="{{ url_for('main.children_list') }}" class="btn btn-primary">
+                <i class="fas fa-users"></i> 管理儿童档案
+            </a>
+        </div>
+        {% else %}
+        
+        <!-- 进度概览 -->
+        <div class="row mb-4">
+            <div class="col-md-3 mb-3">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3 class="text-primary mb-1" id="totalAdvice">{{ progress_data|length }}</h3>
+                        <small class="text-muted">总建议数</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3 class="text-warning mb-1" id="inProgressCount">
+                            {{ progress_data|selectattr('implementation_status', 'equalto', 'in_progress')|list|length }}
+                        </h3>
+                        <small class="text-muted">进行中</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3 class="text-success mb-1" id="completedCount">
+                            {{ progress_data|selectattr('implementation_status', 'equalto', 'completed')|list|length }}
+                        </h3>
+                        <small class="text-muted">已完成</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3 class="text-info mb-1" id="avgRating">
+                            {% set completed_with_rating = progress_data|selectattr('effectiveness_rating', 'defined')|list %}
+                            {% if completed_with_rating %}
+                                {{ "%.1f"|format((completed_with_rating|sum(attribute='effectiveness_rating')) / (completed_with_rating|length)) }}
+                            {% else %}
+                                --
+                            {% endif %}
+                        </h3>
+                        <small class="text-muted">平均评分</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 进度列表 -->
+        <div class="card">
+            <div class="card-header">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0">
+                        <i class="fas fa-list"></i> 建议跟踪记录
+                    </h5>
+                    <div class="btn-group btn-group-sm" role="group">
+                        <input type="radio" class="btn-check" name="statusFilter" id="filterAll" value="all" checked>
+                        <label class="btn btn-outline-secondary" for="filterAll">全部</label>
+                        
+                        <input type="radio" class="btn-check" name="statusFilter" id="filterInProgress" value="in_progress">
+                        <label class="btn btn-outline-warning" for="filterInProgress">进行中</label>
+                        
+                        <input type="radio" class="btn-check" name="statusFilter" id="filterCompleted" value="completed">
+                        <label class="btn btn-outline-success" for="filterCompleted">已完成</label>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                {% if progress_data %}
+                <div id="progressList">
+                    {% for item in progress_data %}
+                    <div class="progress-item" data-status="{{ item.implementation_status }}">
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <div class="flex-grow-1">
+                                <h6 class="mb-1">{{ item.advice_title or '健康建议' }}</h6>
+                                <p class="text-muted mb-2">{{ item.advice_content[:100] }}{% if item.advice_content|length > 100 %}...{% endif %}</p>
+                            </div>
+                            <div class="text-end">
+                                <span class="progress-status {{ item.implementation_status }}">
+                                    {% if item.implementation_status == 'not_started' %}
+                                        <i class="fas fa-clock"></i> 未开始
+                                    {% elif item.implementation_status == 'in_progress' %}
+                                        <i class="fas fa-play"></i> 进行中
+                                    {% elif item.implementation_status == 'completed' %}
+                                        <i class="fas fa-check"></i> 已完成
+                                    {% elif item.implementation_status == 'abandoned' %}
+                                        <i class="fas fa-times"></i> 已放弃
+                                    {% endif %}
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <small class="text-muted">创建时间：</small>
+                                <span class="small">{{ item.created_at.strftime('%Y-%m-%d %H:%M') if item.created_at else '--' }}</span>
+                            </div>
+                            <div class="col-md-6">
+                                {% if item.effectiveness_rating %}
+                                <small class="text-muted">效果评分：</small>
+                                <span class="small">
+                                    {% for i in range(1, 6) %}
+                                        <i class="fas fa-star {% if i <= item.effectiveness_rating %}text-warning{% else %}text-muted{% endif %}"></i>
+                                    {% endfor %}
+                                    ({{ item.effectiveness_rating }}/5)
+                                </span>
+                                {% endif %}
+                            </div>
+                        </div>
+                        
+                        {% if item.parent_feedback %}
+                        <div class="mt-2">
+                            <small class="text-muted">反馈：</small>
+                            <p class="small mb-0">{{ item.parent_feedback }}</p>
+                        </div>
+                        {% endif %}
+                        
+                        <div class="mt-3">
+                            <div class="btn-group btn-group-sm">
+                                {% if item.implementation_status == 'not_started' %}
+                                <button type="button" class="btn btn-outline-primary" onclick="updateStatus('{{ item.id }}', 'in_progress')">
+                                    <i class="fas fa-play"></i> 开始实施
+                                </button>
+                                {% elif item.implementation_status == 'in_progress' %}
+                                <button type="button" class="btn btn-outline-success" onclick="completeAdvice('{{ item.id }}')">
+                                    <i class="fas fa-check"></i> 标记完成
+                                </button>
+                                <button type="button" class="btn btn-outline-secondary" onclick="updateStatus('{{ item.id }}', 'abandoned')">
+                                    <i class="fas fa-times"></i> 放弃
+                                </button>
+                                {% elif item.implementation_status == 'completed' %}
+                                <button type="button" class="btn btn-outline-info" onclick="provideFeedback('{{ item.id }}')">
+                                    <i class="fas fa-comment"></i> 更新反馈
+                                </button>
+                                {% endif %}
+                                <button type="button" class="btn btn-outline-secondary" onclick="viewAdviceDetail('{{ item.id }}')">
+                                    <i class="fas fa-eye"></i> 查看详情
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+                {% else %}
+                <div class="text-center py-5">
+                    <i class="fas fa-chart-line fa-3x text-muted mb-3"></i>
+                    <h5 class="text-muted">暂无进度记录</h5>
+                    <p class="text-muted">开始咨询并获得建议后，这里会显示进度跟踪信息</p>
+                    <a href="{{ url_for('main.chat', child_id=child_info.id) }}" class="btn btn-primary">
+                        <i class="fas fa-comments"></i> 开始咨询
+                    </a>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+        {% endif %}
+    </div>
+</div>
+
+<!-- 完成建议模态框 -->
+<div class="modal fade" id="completeAdviceModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-check"></i> 完成建议实施
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <form id="completeAdviceForm">
+                <input type="hidden" id="completeAdviceId">
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="effectivenessRating" class="form-label">效果评分 <span class="text-danger">*</span></label>
+                        <div class="rating-input">
+                            {% for i in range(1, 6) %}
+                            <input type="radio" id="rating{{ i }}" name="effectiveness_rating" value="{{ i }}" required>
+                            <label for="rating{{ i }}" class="rating-star">
+                                <i class="fas fa-star"></i>
+                            </label>
+                            {% endfor %}
+                        </div>
+                        <small class="text-muted">请为建议的实施效果打分（1-5星）</small>
+                    </div>
+                    <div class="mb-3">
+                        <label for="parentFeedback" class="form-label">实施反馈</label>
+                        <textarea class="form-control" id="parentFeedback" name="parent_feedback" rows="3" 
+                                placeholder="请描述实施过程中的体验、效果或遇到的问题..."></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
+                    <button type="submit" class="btn btn-success">
+                        <i class="fas fa-save"></i> 保存完成记录
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- 反馈模态框 -->
+<div class="modal fade" id="feedbackModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-comment"></i> 更新反馈
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <form id="feedbackForm">
+                <input type="hidden" id="feedbackAdviceId">
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="updateEffectivenessRating" class="form-label">效果评分</label>
+                        <div class="rating-input">
+                            {% for i in range(1, 6) %}
+                            <input type="radio" id="updateRating{{ i }}" name="effectiveness_rating" value="{{ i }}">
+                            <label for="updateRating{{ i }}" class="rating-star">
+                                <i class="fas fa-star"></i>
+                            </label>
+                            {% endfor %}
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="updateParentFeedback" class="form-label">反馈内容</label>
+                        <textarea class="form-control" id="updateParentFeedback" name="parent_feedback" rows="3"></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-save"></i> 更新反馈
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+.rating-input {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+
+.rating-input input[type="radio"] {
+    display: none;
+}
+
+.rating-star {
+    cursor: pointer;
+    font-size: 1.5rem;
+    color: #ddd;
+    transition: color 0.2s;
+}
+
+.rating-input input[type="radio"]:checked ~ .rating-star,
+.rating-input .rating-star:hover,
+.rating-input .rating-star:hover ~ .rating-star {
+    color: #ffc107;
+}
+</style>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/progress.js') }}"></script>
+{% endblock %}

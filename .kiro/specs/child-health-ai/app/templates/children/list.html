@@ -1,0 +1,232 @@
+{% extends "base.html" %}
+
+{% block title %}儿童档案管理 - 儿童健康成长AI助手{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2><i class="fas fa-users"></i> 儿童档案管理</h2>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#addChildModal">
+                <i class="fas fa-plus"></i> 添加儿童档案
+            </button>
+        </div>
+
+        {% if children %}
+            <div class="row">
+                {% for child in children %}
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card child-card h-100" data-child-id="{{ child.id }}">
+                        <div class="card-header bg-{{ 'info' if child.age_group == '0-6' else 'success' if child.age_group == '6-12' else 'warning' }}">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h5 class="card-title mb-0 text-white">
+                                    <i class="fas fa-{{ 'baby' if child.age_group == '0-6' else 'child' if child.age_group == '6-12' else 'user-graduate' }}"></i>
+                                    {{ child.name }}
+                                </h5>
+                                <div class="dropdown">
+                                    <button class="btn btn-sm btn-outline-light" type="button" data-bs-toggle="dropdown">
+                                        <i class="fas fa-ellipsis-v"></i>
+                                    </button>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#" onclick="editChild('{{ child.id }}')">
+                                            <i class="fas fa-edit"></i> 编辑
+                                        </a></li>
+                                        <li><a class="dropdown-item" href="#" onclick="viewProgress('{{ child.id }}')">
+                                            <i class="fas fa-chart-line"></i> 查看进度
+                                        </a></li>
+                                        <li><hr class="dropdown-divider"></li>
+                                        <li><a class="dropdown-item text-danger" href="#" onclick="deleteChild('{{ child.id }}')">
+                                            <i class="fas fa-trash"></i> 删除
+                                        </a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="row mb-3">
+                                <div class="col-6">
+                                    <small class="text-muted">年龄</small>
+                                    <div class="fw-bold">{{ child.age_display }}</div>
+                                </div>
+                                <div class="col-6">
+                                    <small class="text-muted">性别</small>
+                                    <div class="fw-bold">
+                                        <i class="fas fa-{{ 'mars' if child.gender == 'male' else 'venus' }} text-{{ 'primary' if child.gender == 'male' else 'danger' }}"></i>
+                                        {{ '男孩' if child.gender == 'male' else '女孩' }}
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <small class="text-muted">年龄段</small>
+                                <div>
+                                    <span class="badge bg-{{ 'info' if child.age_group == '0-6' else 'success' if child.age_group == '6-12' else 'warning' }}">
+                                        {{ child.age_group_display }}
+                                    </span>
+                                </div>
+                            </div>
+
+                            {% if child.development_stage %}
+                            <div class="mb-3">
+                                <small class="text-muted">发展阶段</small>
+                                <div class="fw-bold">{{ child.development_stage }}</div>
+                            </div>
+                            {% endif %}
+
+                            {% if child.milestones %}
+                            <div class="mb-3">
+                                <small class="text-muted">发展里程碑</small>
+                                <div class="milestone-indicators">
+                                    {% for milestone in child.milestones[:3] %}
+                                    <span class="badge bg-light text-dark me-1 mb-1">{{ milestone }}</span>
+                                    {% endfor %}
+                                    {% if child.milestones|length > 3 %}
+                                    <span class="badge bg-secondary">+{{ child.milestones|length - 3 }}</span>
+                                    {% endif %}
+                                </div>
+                            </div>
+                            {% endif %}
+
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-outline-primary btn-sm" onclick="startChat('{{ child.id }}')">
+                                    <i class="fas fa-comments"></i> 开始咨询
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-footer text-muted">
+                            <small>
+                                <i class="fas fa-clock"></i> 
+                                创建于 {{ child.created_at.strftime('%Y-%m-%d') }}
+                            </small>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div class="text-center py-5">
+                <i class="fas fa-baby fa-3x text-muted mb-3"></i>
+                <h4 class="text-muted">还没有儿童档案</h4>
+                <p class="text-muted">点击上方按钮添加第一个儿童档案</p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#addChildModal">
+                    <i class="fas fa-plus"></i> 添加儿童档案
+                </button>
+            </div>
+        {% endif %}
+    </div>
+</div>
+
+<!-- 添加儿童档案模态框 -->
+<div class="modal fade" id="addChildModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-plus"></i> 添加儿童档案
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <form id="addChildForm">
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="childName" class="form-label">姓名 <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" id="childName" name="name" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="childGender" class="form-label">性别 <span class="text-danger">*</span></label>
+                            <select class="form-select" id="childGender" name="gender" required>
+                                <option value="">请选择</option>
+                                <option value="male">男孩</option>
+                                <option value="female">女孩</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="childBirthDate" class="form-label">出生日期 <span class="text-danger">*</span></label>
+                            <input type="date" class="form-control" id="childBirthDate" name="birth_date" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">当前年龄</label>
+                            <div class="form-control-plaintext" id="currentAge">请选择出生日期</div>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="specialConditions" class="form-label">特殊情况说明</label>
+                        <textarea class="form-control" id="specialConditions" name="special_conditions" rows="3" 
+                                  placeholder="如有特殊健康状况、过敏史、发育特点等，请在此说明"></textarea>
+                    </div>
+                    <div class="alert alert-info">
+                        <i class="fas fa-info-circle"></i>
+                        <strong>隐私保护：</strong>您的孩子信息将被安全加密存储，仅用于提供个性化健康建议。
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-save"></i> 保存档案
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- 编辑儿童档案模态框 -->
+<div class="modal fade" id="editChildModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-edit"></i> 编辑儿童档案
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <form id="editChildForm">
+                <input type="hidden" id="editChildId" name="child_id">
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="editChildName" class="form-label">姓名 <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" id="editChildName" name="name" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="editChildGender" class="form-label">性别 <span class="text-danger">*</span></label>
+                            <select class="form-select" id="editChildGender" name="gender" required>
+                                <option value="">请选择</option>
+                                <option value="male">男孩</option>
+                                <option value="female">女孩</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="editChildBirthDate" class="form-label">出生日期 <span class="text-danger">*</span></label>
+                            <input type="date" class="form-control" id="editChildBirthDate" name="birth_date" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">当前年龄</label>
+                            <div class="form-control-plaintext" id="editCurrentAge"></div>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="editSpecialConditions" class="form-label">特殊情况说明</label>
+                        <textarea class="form-control" id="editSpecialConditions" name="special_conditions" rows="3"></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-save"></i> 保存更改
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/children.js') }}"></script>
+{% endblock %}

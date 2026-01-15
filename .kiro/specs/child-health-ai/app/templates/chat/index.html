@@ -1,0 +1,248 @@
+{% extends "base.html" %}
+
+{% block title %}智能健康咨询 - 儿童健康成长AI助手{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2><i class="fas fa-comments"></i> 智能健康咨询</h2>
+            {% if child_info %}
+            <div class="d-flex align-items-center">
+                <span class="badge bg-info me-2">
+                    <i class="fas fa-user"></i> {{ child_info.name }}
+                </span>
+                <button type="button" class="btn btn-outline-secondary btn-sm" onclick="switchChild()">
+                    <i class="fas fa-exchange-alt"></i> 切换儿童
+                </button>
+            </div>
+            {% endif %}
+        </div>
+
+        {% if not child_info %}
+        <div class="alert alert-info">
+            <h5 class="alert-heading">
+                <i class="fas fa-info-circle"></i> 选择儿童档案
+            </h5>
+            <p>请先选择一个儿童档案以获得个性化的健康建议。</p>
+            <hr>
+            <a href="{{ url_for('main.children_list') }}" class="btn btn-primary">
+                <i class="fas fa-users"></i> 管理儿童档案
+            </a>
+        </div>
+        {% endif %}
+
+        <div class="chat-container">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message assistant">
+                    <div class="message-bubble">
+                        <div class="d-flex align-items-start">
+                            <div class="avatar-container me-3">
+                                <div class="avatar bg-primary text-white rounded-circle d-flex align-items-center justify-content-center">
+                                    <i class="fas fa-robot"></i>
+                                </div>
+                            </div>
+                            <div class="flex-grow-1">
+                                {% if child_info %}
+                                <div class="welcome-message">
+                                    <h6 class="mb-2 text-primary">
+                                        <i class="fas fa-hand-paper"></i> 欢迎使用儿童健康成长AI助手
+                                    </h6>
+                                    <p class="mb-2">我了解到您想咨询关于 <strong>{{ child_info.name }}</strong> 的问题。</p>
+                                    <div class="child-info-card bg-light p-3 rounded mb-2">
+                                        <div class="row">
+                                            <div class="col-6">
+                                                <small class="text-muted">年龄段</small>
+                                                <div><span class="badge bg-info">{{ child_info.age_group_display }}</span></div>
+                                            </div>
+                                            <div class="col-6">
+                                                <small class="text-muted">发展阶段</small>
+                                                <div class="fw-bold">{{ child_info.development_stage }}</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="mb-0">我会根据 {{ child_info.name }} 的年龄特点为您提供专业建议。请告诉我您想咨询什么问题？</p>
+                                </div>
+                                {% else %}
+                                <div class="welcome-message">
+                                    <h6 class="mb-2 text-primary">
+                                        <i class="fas fa-hand-paper"></i> 欢迎使用儿童健康成长AI助手
+                                    </h6>
+                                    <p class="mb-2">我可以为您提供0-18岁儿童的健康成长建议。</p>
+                                    <div class="quick-actions mb-2">
+                                        <small class="text-muted d-block mb-1">快速开始：</small>
+                                        <button type="button" class="btn btn-outline-primary btn-sm me-1 mb-1" onclick="selectChildForChat()">
+                                            <i class="fas fa-user-plus"></i> 选择儿童档案
+                                        </button>
+                                        <button type="button" class="btn btn-outline-info btn-sm mb-1" onclick="showSampleQuestions()">
+                                            <i class="fas fa-question-circle"></i> 常见问题
+                                        </button>
+                                    </div>
+                                    <p class="mb-0">请告诉我您想咨询什么问题，我会为您提供专业的建议。</p>
+                                </div>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="message-time">
+                        刚刚
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-input-area">
+                <!-- 快速问题按钮 -->
+                <div class="quick-questions mb-2" id="quickQuestions" style="display: none;">
+                    <div class="d-flex flex-wrap gap-1">
+                        {% if child_info %}
+                            {% if child_info.age_group == '0-6' %}
+                            <button type="button" class="btn btn-outline-primary btn-sm" onclick="insertQuickQuestion('孩子不爱吃饭怎么办？')">不爱吃饭</button>
+                            <button type="button" class="btn btn-outline-primary btn-sm" onclick="insertQuickQuestion('孩子睡眠不规律怎么调整？')">睡眠问题</button>
+                            <button type="button" class="btn btn-outline-primary btn-sm" onclick="insertQuickQuestion('孩子语言发展慢怎么办？')">语言发展</button>
+                            <button type="button" class="btn btn-outline-primary btn-sm" onclick="insertQuickQuestion('如何培养孩子的安全意识？')">安全教育</button>
+                            {% elif child_info.age_group == '6-12' %}
+                            <button type="button" class="btn btn-outline-success btn-sm" onclick="insertQuickQuestion('孩子学习注意力不集中怎么办？')">注意力问题</button>
+                            <button type="button" class="btn btn-outline-success btn-sm" onclick="insertQuickQuestion('如何培养孩子的社交技能？')">社交技能</button>
+                            <button type="button" class="btn btn-outline-success btn-sm" onclick="insertQuickQuestion('孩子情绪管理能力差怎么办？')">情绪管理</button>
+                            <button type="button" class="btn btn-outline-success btn-sm" onclick="insertQuickQuestion('如何建立良好的学习习惯？')">学习习惯</button>
+                            {% else %}
+                            <button type="button" class="btn btn-outline-warning btn-sm" onclick="insertQuickQuestion('青春期孩子叛逆怎么办？')">青春期叛逆</button>
+                            <button type="button" class="btn btn-outline-warning btn-sm" onclick="insertQuickQuestion('如何与青春期孩子沟通？')">亲子沟通</button>
+                            <button type="button" class="btn btn-outline-warning btn-sm" onclick="insertQuickQuestion('孩子学习压力大怎么缓解？')">学习压力</button>
+                            <button type="button" class="btn btn-outline-warning btn-sm" onclick="insertQuickQuestion('如何培养孩子的独立性？')">独立性培养</button>
+                            {% endif %}
+                        {% else %}
+                        <button type="button" class="btn btn-outline-primary btn-sm" onclick="insertQuickQuestion('孩子不爱吃饭怎么办？')">营养问题</button>
+                        <button type="button" class="btn btn-outline-primary btn-sm" onclick="insertQuickQuestion('孩子睡眠不好怎么办？')">睡眠问题</button>
+                        <button type="button" class="btn btn-outline-primary btn-sm" onclick="insertQuickQuestion('如何培养孩子的学习习惯？')">学习习惯</button>
+                        <button type="button" class="btn btn-outline-primary btn-sm" onclick="insertQuickQuestion('孩子情绪管理问题')">情绪管理</button>
+                        {% endif %}
+                    </div>
+                </div>
+                
+                <form id="chatForm">
+                    <input type="hidden" id="childId" value="{{ child_info.id if child_info else '' }}">
+                    <input type="hidden" id="parentId" value="{{ parent_id }}">
+                    
+                    <div class="input-group">
+                        <textarea class="form-control" id="messageInput" rows="2" 
+                                placeholder="请描述您的问题..." required 
+                                style="resize: none;"></textarea>
+                        <div class="input-group-append d-flex flex-column">
+                            <button type="button" class="btn btn-outline-secondary btn-sm mb-1" onclick="toggleQuickQuestions()" title="快速问题">
+                                <i class="fas fa-question-circle"></i>
+                            </button>
+                            <button type="submit" class="btn btn-primary" id="sendButton" title="发送消息">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+                
+                <div class="chat-actions mt-2 d-flex justify-content-between align-items-center">
+                    <div class="action-buttons">
+                        <button type="button" class="btn btn-outline-secondary btn-sm me-1" onclick="clearChat()" title="清空对话">
+                            <i class="fas fa-trash"></i>
+                            <span class="d-none d-md-inline">清空</span>
+                        </button>
+                        {% if child_info %}
+                        <button type="button" class="btn btn-outline-info btn-sm me-1" onclick="viewChildProgress()" title="查看进度">
+                            <i class="fas fa-chart-line"></i>
+                            <span class="d-none d-md-inline">进度</span>
+                        </button>
+                        {% endif %}
+                        <button type="button" class="btn btn-outline-success btn-sm" onclick="exportChatHistory()" title="导出对话">
+                            <i class="fas fa-download"></i>
+                            <span class="d-none d-md-inline">导出</span>
+                        </button>
+                    </div>
+                    <div class="chat-info">
+                        <small class="text-muted">
+                            <i class="fas fa-shield-alt"></i> 
+                            <span class="d-none d-md-inline">安全私密对话</span>
+                            <span class="d-md-none">安全</span>
+                        </small>
+                    </div>
+                </div>
+                
+                <div class="mt-2">
+                    <small class="text-muted">
+                        <i class="fas fa-info-circle"></i> 
+                        <span class="d-none d-md-inline">提示：详细描述问题有助于获得更准确的建议</span>
+                        <span class="d-md-none">详细描述问题获得更好建议</span>
+                    </small>
+                </div>
+            </div>
+        </div>
+
+        {% if child_info %}
+        <div class="row mt-4">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h6 class="mb-0">
+                            <i class="fas fa-user-circle"></i> 儿童信息
+                        </h6>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-6">
+                                <small class="text-muted">姓名</small>
+                                <div class="fw-bold">{{ child_info.name }}</div>
+                            </div>
+                            <div class="col-6">
+                                <small class="text-muted">年龄段</small>
+                                <div>
+                                    <span class="badge bg-info">{{ child_info.age_group_display }}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h6 class="mb-0">
+                            <i class="fas fa-shield-alt"></i> 安全提醒
+                        </h6>
+                    </div>
+                    <div class="card-body">
+                        <small class="text-warning">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            本系统提供的建议仅供参考，不能替代专业医疗诊断。如有紧急情况，请立即就医。
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+    </div>
+</div>
+
+<!-- 儿童选择模态框 -->
+<div class="modal fade" id="childSelectModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-users"></i> 选择儿童档案
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div id="childrenList">
+                    <div class="text-center">
+                        <div class="loading-spinner"></div>
+                        <p class="mt-2">加载中...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+{% endblock %}

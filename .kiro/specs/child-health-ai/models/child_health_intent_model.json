@@ -1,0 +1,2768 @@
+{
+  "patterns": {
+    "growth_development": [
+      "身高|体重|发育|成长|长个|增重|发育迟缓|生长曲线",
+      "里程碑|发展指标|运动能力|精细动作|大运动",
+      "牙齿|出牙|换牙|乳牙|恒牙",
+      "第二性征",
+      "正常吗"
+    ],
+    "nutrition_feeding": [
+      "喂养|营养|辅食|奶粉|母乳|断奶",
+      "挑食|偏食|厌食|食欲|饮食习惯",
+      "维生素|钙|铁|锌|营养素|营养不良",
+      "过敏|食物过敏|乳糖不耐受"
+    ],
+    "behavior_psychology": [
+      "行为|脾气|情绪|哭闹|发脾气|任性",
+      "心理|焦虑|恐惧|害怕|紧张|压力",
+      "自信|自尊|性格|内向|外向",
+      "注意力|专注力|多动|冲动|ADHD",
+      "正常吗|怎么办|是多动症吗"
+    ],
+    "safety_prevention": [
+      "安全|危险|预防|保护|意外|伤害",
+      "疫苗|接种|免疫|预防针",
+      "中毒|误食|烫伤|摔伤|外伤",
+      "网络安全|陌生人|拐骗|性教育"
+    ],
+    "learning_education": [
+      "学习|功课|作业|成绩|考试|不爱学习",
+      "阅读|识字|数学|语言|表达能力|阅读兴趣",
+      "兴趣|爱好|才艺|特长|天赋|兴趣班",
+      "学校|老师|同学|适应|入学|新学校"
+    ],
+    "sleep_habits": [
+      "睡眠|睡觉|失眠|入睡|睡不着",
+      "作息|睡眠时间|早睡|晚睡|熬夜",
+      "噩梦|夜惊|梦游|打鼾|磨牙",
+      "午睡|睡眠质量|睡眠环境"
+    ],
+    "social_skills": [
+      "社交|交友|朋友|同伴|合作|分享",
+      "礼貌|礼仪|规则|纪律|玩具",
+      "沟通|表达|倾听|理解|共情|与人交往",
+      "团队|集体|领导力|协作|没有朋友|帮助他"
+    ],
+    "puberty_changes": [
+      "青春期|叛逆|独立|自主|隐私|月经|变声",
+      "身体变化|生理变化|心理变化|第二性征",
+      "异性|恋爱|早恋|性教育|性知识",
+      "价值观|人生观|理想|目标|沟通"
+    ],
+    "parent_guidance": [
+      "家长|父母|育儿|管教|亲子关系|家庭教育",
+      "犯错.*教育|教育方法|沟通技巧",
+      "奖励|惩罚|规矩|界限|原则|平衡.*工作|工作.*陪伴",
+      "陪伴|关爱|理解|支持|鼓励|建立.*亲子"
+    ],
+    "emergency_child": [
+      "紧急|急救|发烧|高热|抽搐|39度|高烧",
+      "呼吸困难|窒息|中毒|过敏反应|很急",
+      "外伤|出血|骨折|烧伤|烫伤|摔倒|头部",
+      "意识不清|昏迷|休克|严重|误食|药片",
+      "很严重|很急"
+    ]
+  },
+  "intents": {
+    "growth_development": 1001,
+    "nutrition_feeding": 1002,
+    "behavior_psychology": 1003,
+    "safety_prevention": 1004,
+    "learning_education": 1005,
+    "sleep_habits": 1006,
+    "social_skills": 1007,
+    "puberty_changes": 1008,
+    "parent_guidance": 1009,
+    "emergency_child": 1010
+  },
+  "best_accuracy": 0.6585365853658537,
+  "training_history": [
+    {
+      "timestamp": "2025-08-19T17:06:27.367941",
+      "dataset_size": 205,
+      "train_size": 164,
+      "test_size": 41,
+      "baseline_accuracy": 0.6585365853658537,
+      "final_accuracy": 0.6585365853658537,
+      "improvement": 0.0,
+      "baseline_evaluation": {
+        "overall_accuracy": 0.6585365853658537,
+        "average_confidence": 0.23658536585365852,
+        "total_samples": 41,
+        "correct_predictions": 27,
+        "intent_stats": {
+          "sleep_habits": {
+            "total": 4,
+            "correct": 4,
+            "predictions": [
+              {
+                "text": "宝宝睡觉环境怎么布置？",
+                "predicted": "sleep_habits",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "孩子总是做噩梦，怎么缓解？",
+                "predicted": "sleep_habits",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "孩子入睡困难，总是翻来覆去？",
+                "predicted": "sleep_habits",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "孩子睡觉要不要开夜灯？",
+                "predicted": "sleep_habits",
+                "confidence": 0.25,
+                "correct": true
+              }
+            ],
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0
+          },
+          "parent_guidance": {
+            "total": 4,
+            "correct": 0,
+            "predictions": [
+              {
+                "text": "怎么让孩子信任我？",
+                "predicted": "unknown",
+                "confidence": 0.0,
+                "correct": false
+              },
+              {
+                "text": "怎么支持孩子的兴趣爱好？",
+                "predicted": "learning_education",
+                "confidence": 0.25,
+                "correct": false
+              },
+              {
+                "text": "孩子不听话可以打吗？",
+                "predicted": "unknown",
+                "confidence": 0.0,
+                "correct": false
+              },
+              {
+                "text": "孩子总是和我对着干？",
+                "predicted": "unknown",
+                "confidence": 0.0,
+                "correct": false
+              }
+            ],
+            "accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          },
+          "social_skills": {
+            "total": 4,
+            "correct": 4,
+            "predictions": [
+              {
+                "text": "怎么教孩子与人交往？",
+                "predicted": "social_skills",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "如何教孩子懂礼貌？",
+                "predicted": "social_skills",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "如何提高孩子的领导力？",
+                "predicted": "social_skills",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "如何提高孩子的社交能力？",
+                "predicted": "social_skills",
+                "confidence": 0.3,
+                "correct": true
+              }
+            ],
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0
+          },
+          "nutrition_feeding": {
+            "total": 4,
+            "correct": 3,
+            "predictions": [
+              {
+                "text": "孩子缺钙需要补充钙片吗？",
+                "predicted": "nutrition_feeding",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "宝宝可以吃大人的饭菜吗？",
+                "predicted": "unknown",
+                "confidence": 0.0,
+                "correct": false
+              },
+              {
+                "text": "孩子对鸡蛋过敏，怎么补充蛋白质？",
+                "predicted": "nutrition_feeding",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "孩子挑食不爱吃蔬菜怎么办？",
+                "predicted": "nutrition_feeding",
+                "confidence": 0.3,
+                "correct": true
+              }
+            ],
+            "accuracy": 0.75,
+            "precision": 0.5,
+            "recall": 0.75,
+            "f1_score": 0.6
+          },
+          "learning_education": {
+            "total": 4,
+            "correct": 4,
+            "predictions": [
+              {
+                "text": "孩子数学成绩不好，怎么提高？",
+                "predicted": "learning_education",
+                "confidence": 0.6,
+                "correct": true
+              },
+              {
+                "text": "孩子学习没有动力，怎么激发？",
+                "predicted": "learning_education",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "孩子在学校被欺负了怎么办？",
+                "predicted": "learning_education",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "宝宝对什么都不感兴趣怎么办？",
+                "predicted": "learning_education",
+                "confidence": 0.3,
+                "correct": true
+              }
+            ],
+            "accuracy": 1.0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1_score": 0.888888888888889
+          },
+          "behavior_psychology": {
+            "total": 4,
+            "correct": 4,
+            "predictions": [
+              {
+                "text": "孩子有攻击性行为，怎么纠正？",
+                "predicted": "behavior_psychology",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "孩子有强迫行为，需要看医生吗？",
+                "predicted": "behavior_psychology",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "宝宝自信心不足，怎么鼓励？",
+                "predicted": "behavior_psychology",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "孩子总是发脾气哭闹怎么办？",
+                "predicted": "behavior_psychology",
+                "confidence": 0.25,
+                "correct": true
+              }
+            ],
+            "accuracy": 1.0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1_score": 0.8
+          },
+          "growth_development": {
+            "total": 4,
+            "correct": 2,
+            "predictions": [
+              {
+                "text": "3岁孩子体重偏轻，怎么办？",
+                "predicted": "growth_development",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "宝宝长牙期间总是哭闹怎么办？",
+                "predicted": "behavior_psychology",
+                "confidence": 0.25,
+                "correct": false
+              },
+              {
+                "text": "青春期孩子长高很快，需要补充营养吗？",
+                "predicted": "nutrition_feeding",
+                "confidence": 0.25,
+                "correct": false
+              },
+              {
+                "text": "宝宝体重增长太快，会不会有问题？",
+                "predicted": "growth_development",
+                "confidence": 0.25,
+                "correct": true
+              }
+            ],
+            "accuracy": 0.5,
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1_score": 0.5714285714285715
+          },
+          "safety_prevention": {
+            "total": 4,
+            "correct": 3,
+            "predictions": [
+              {
+                "text": "孩子走失了怎么办？",
+                "predicted": "unknown",
+                "confidence": 0.0,
+                "correct": false
+              },
+              {
+                "text": "孩子疫苗接种时间表是什么？",
+                "predicted": "safety_prevention",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "宝宝学走路怎么防止摔伤？",
+                "predicted": "safety_prevention",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "如何教孩子保护自己？",
+                "predicted": "safety_prevention",
+                "confidence": 0.25,
+                "correct": true
+              }
+            ],
+            "accuracy": 0.75,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1_score": 0.8571428571428571
+          },
+          "emergency_child": {
+            "total": 5,
+            "correct": 2,
+            "predictions": [
+              {
+                "text": "孩子哮喘发作了怎么办？",
+                "predicted": "unknown",
+                "confidence": 0.0,
+                "correct": false
+              },
+              {
+                "text": "孩子误食了大量维生素？",
+                "predicted": "nutrition_feeding",
+                "confidence": 0.25,
+                "correct": false
+              },
+              {
+                "text": "孩子过敏反应很严重！",
+                "predicted": "emergency_child",
+                "confidence": 0.5,
+                "correct": true
+              },
+              {
+                "text": "宝宝发烧不退，需要去医院吗？",
+                "predicted": "emergency_child",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "宝宝过敏性休克怎么办？",
+                "predicted": "nutrition_feeding",
+                "confidence": 0.25,
+                "correct": false
+              }
+            ],
+            "accuracy": 0.4,
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1_score": 0.5714285714285715
+          },
+          "puberty_changes": {
+            "total": 4,
+            "correct": 1,
+            "predictions": [
+              {
+                "text": "孩子青春期长痘痘怎么办？",
+                "predicted": "puberty_changes",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "孩子对未来很迷茫怎么办？",
+                "predicted": "unknown",
+                "confidence": 0.0,
+                "correct": false
+              },
+              {
+                "text": "孩子身体发育和同龄人不同步？",
+                "predicted": "growth_development",
+                "confidence": 0.25,
+                "correct": false
+              },
+              {
+                "text": "青春期孩子自尊心很强？",
+                "predicted": "behavior_psychology",
+                "confidence": 0.3,
+                "correct": false
+              }
+            ],
+            "accuracy": 0.25,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1_score": 0.4
+          }
+        },
+        "confusion_matrix": {
+          "sleep_habits": {
+            "sleep_habits": 4,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "nutrition_feeding": 0,
+            "learning_education": 0,
+            "behavior_psychology": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "parent_guidance": {
+            "unknown": 3,
+            "learning_education": 1,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "nutrition_feeding": 0,
+            "behavior_psychology": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "social_skills": {
+            "social_skills": 4,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "nutrition_feeding": 0,
+            "learning_education": 0,
+            "behavior_psychology": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "nutrition_feeding": {
+            "nutrition_feeding": 3,
+            "unknown": 1,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "learning_education": 0,
+            "behavior_psychology": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "learning_education": {
+            "learning_education": 4,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "nutrition_feeding": 0,
+            "behavior_psychology": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "behavior_psychology": {
+            "behavior_psychology": 4,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "nutrition_feeding": 0,
+            "learning_education": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "growth_development": {
+            "growth_development": 2,
+            "behavior_psychology": 1,
+            "nutrition_feeding": 1,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "learning_education": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "safety_prevention": {
+            "unknown": 1,
+            "safety_prevention": 3,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "nutrition_feeding": 0,
+            "learning_education": 0,
+            "behavior_psychology": 0,
+            "growth_development": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "emergency_child": {
+            "unknown": 1,
+            "nutrition_feeding": 2,
+            "emergency_child": 2,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "learning_education": 0,
+            "behavior_psychology": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "puberty_changes": 0
+          },
+          "puberty_changes": {
+            "puberty_changes": 1,
+            "unknown": 1,
+            "growth_development": 1,
+            "behavior_psychology": 1,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "nutrition_feeding": 0,
+            "learning_education": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0
+          }
+        },
+        "evaluation_time": "2025-08-19T17:06:27.344898"
+      },
+      "final_evaluation": {
+        "overall_accuracy": 0.6585365853658537,
+        "average_confidence": 0.2546341463414634,
+        "total_samples": 41,
+        "correct_predictions": 27,
+        "intent_stats": {
+          "sleep_habits": {
+            "total": 4,
+            "correct": 4,
+            "predictions": [
+              {
+                "text": "宝宝睡觉环境怎么布置？",
+                "predicted": "sleep_habits",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "孩子总是做噩梦，怎么缓解？",
+                "predicted": "sleep_habits",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "孩子入睡困难，总是翻来覆去？",
+                "predicted": "sleep_habits",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "孩子睡觉要不要开夜灯？",
+                "predicted": "sleep_habits",
+                "confidence": 0.25,
+                "correct": true
+              }
+            ],
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0
+          },
+          "parent_guidance": {
+            "total": 4,
+            "correct": 0,
+            "predictions": [
+              {
+                "text": "怎么让孩子信任我？",
+                "predicted": "unknown",
+                "confidence": 0.0,
+                "correct": false
+              },
+              {
+                "text": "怎么支持孩子的兴趣爱好？",
+                "predicted": "learning_education",
+                "confidence": 0.25,
+                "correct": false
+              },
+              {
+                "text": "孩子不听话可以打吗？",
+                "predicted": "unknown",
+                "confidence": 0.0,
+                "correct": false
+              },
+              {
+                "text": "孩子总是和我对着干？",
+                "predicted": "unknown",
+                "confidence": 0.0,
+                "correct": false
+              }
+            ],
+            "accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          },
+          "social_skills": {
+            "total": 4,
+            "correct": 4,
+            "predictions": [
+              {
+                "text": "怎么教孩子与人交往？",
+                "predicted": "social_skills",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "如何教孩子懂礼貌？",
+                "predicted": "social_skills",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "如何提高孩子的领导力？",
+                "predicted": "social_skills",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "如何提高孩子的社交能力？",
+                "predicted": "social_skills",
+                "confidence": 0.3,
+                "correct": true
+              }
+            ],
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0
+          },
+          "nutrition_feeding": {
+            "total": 4,
+            "correct": 3,
+            "predictions": [
+              {
+                "text": "孩子缺钙需要补充钙片吗？",
+                "predicted": "nutrition_feeding",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "宝宝可以吃大人的饭菜吗？",
+                "predicted": "unknown",
+                "confidence": 0.0,
+                "correct": false
+              },
+              {
+                "text": "孩子对鸡蛋过敏，怎么补充蛋白质？",
+                "predicted": "nutrition_feeding",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "孩子挑食不爱吃蔬菜怎么办？",
+                "predicted": "nutrition_feeding",
+                "confidence": 0.3,
+                "correct": true
+              }
+            ],
+            "accuracy": 0.75,
+            "precision": 0.5,
+            "recall": 0.75,
+            "f1_score": 0.6
+          },
+          "learning_education": {
+            "total": 4,
+            "correct": 4,
+            "predictions": [
+              {
+                "text": "孩子数学成绩不好，怎么提高？",
+                "predicted": "learning_education",
+                "confidence": 0.6,
+                "correct": true
+              },
+              {
+                "text": "孩子学习没有动力，怎么激发？",
+                "predicted": "learning_education",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "孩子在学校被欺负了怎么办？",
+                "predicted": "learning_education",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "宝宝对什么都不感兴趣怎么办？",
+                "predicted": "learning_education",
+                "confidence": 0.3,
+                "correct": true
+              }
+            ],
+            "accuracy": 1.0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1_score": 0.888888888888889
+          },
+          "behavior_psychology": {
+            "total": 4,
+            "correct": 3,
+            "predictions": [
+              {
+                "text": "孩子有攻击性行为，怎么纠正？",
+                "predicted": "behavior_psychology",
+                "confidence": 0.2,
+                "correct": true
+              },
+              {
+                "text": "孩子有强迫行为，需要看医生吗？",
+                "predicted": "behavior_psychology",
+                "confidence": 0.2,
+                "correct": true
+              },
+              {
+                "text": "宝宝自信心不足，怎么鼓励？",
+                "predicted": "parent_guidance",
+                "confidence": 0.25,
+                "correct": false
+              },
+              {
+                "text": "孩子总是发脾气哭闹怎么办？",
+                "predicted": "behavior_psychology",
+                "confidence": 0.4,
+                "correct": true
+              }
+            ],
+            "accuracy": 0.75,
+            "precision": 0.42857142857142855,
+            "recall": 0.75,
+            "f1_score": 0.5454545454545454
+          },
+          "growth_development": {
+            "total": 4,
+            "correct": 2,
+            "predictions": [
+              {
+                "text": "3岁孩子体重偏轻，怎么办？",
+                "predicted": "growth_development",
+                "confidence": 0.2,
+                "correct": true
+              },
+              {
+                "text": "宝宝长牙期间总是哭闹怎么办？",
+                "predicted": "behavior_psychology",
+                "confidence": 0.4,
+                "correct": false
+              },
+              {
+                "text": "青春期孩子长高很快，需要补充营养吗？",
+                "predicted": "nutrition_feeding",
+                "confidence": 0.25,
+                "correct": false
+              },
+              {
+                "text": "宝宝体重增长太快，会不会有问题？",
+                "predicted": "growth_development",
+                "confidence": 0.2,
+                "correct": true
+              }
+            ],
+            "accuracy": 0.5,
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1_score": 0.5714285714285715
+          },
+          "safety_prevention": {
+            "total": 4,
+            "correct": 3,
+            "predictions": [
+              {
+                "text": "孩子走失了怎么办？",
+                "predicted": "behavior_psychology",
+                "confidence": 0.2,
+                "correct": false
+              },
+              {
+                "text": "孩子疫苗接种时间表是什么？",
+                "predicted": "safety_prevention",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "宝宝学走路怎么防止摔伤？",
+                "predicted": "safety_prevention",
+                "confidence": 0.25,
+                "correct": true
+              },
+              {
+                "text": "如何教孩子保护自己？",
+                "predicted": "safety_prevention",
+                "confidence": 0.25,
+                "correct": true
+              }
+            ],
+            "accuracy": 0.75,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1_score": 0.8571428571428571
+          },
+          "emergency_child": {
+            "total": 5,
+            "correct": 2,
+            "predictions": [
+              {
+                "text": "孩子哮喘发作了怎么办？",
+                "predicted": "behavior_psychology",
+                "confidence": 0.2,
+                "correct": false
+              },
+              {
+                "text": "孩子误食了大量维生素？",
+                "predicted": "nutrition_feeding",
+                "confidence": 0.25,
+                "correct": false
+              },
+              {
+                "text": "孩子过敏反应很严重！",
+                "predicted": "emergency_child",
+                "confidence": 0.6,
+                "correct": true
+              },
+              {
+                "text": "宝宝发烧不退，需要去医院吗？",
+                "predicted": "emergency_child",
+                "confidence": 0.2,
+                "correct": true
+              },
+              {
+                "text": "宝宝过敏性休克怎么办？",
+                "predicted": "nutrition_feeding",
+                "confidence": 0.25,
+                "correct": false
+              }
+            ],
+            "accuracy": 0.4,
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1_score": 0.5714285714285715
+          },
+          "puberty_changes": {
+            "total": 4,
+            "correct": 2,
+            "predictions": [
+              {
+                "text": "孩子青春期长痘痘怎么办？",
+                "predicted": "puberty_changes",
+                "confidence": 0.3,
+                "correct": true
+              },
+              {
+                "text": "孩子对未来很迷茫怎么办？",
+                "predicted": "behavior_psychology",
+                "confidence": 0.24,
+                "correct": false
+              },
+              {
+                "text": "孩子身体发育和同龄人不同步？",
+                "predicted": "growth_development",
+                "confidence": 0.2,
+                "correct": false
+              },
+              {
+                "text": "青春期孩子自尊心很强？",
+                "predicted": "puberty_changes",
+                "confidence": 0.3,
+                "correct": true
+              }
+            ],
+            "accuracy": 0.5,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1_score": 0.6666666666666666
+          }
+        },
+        "confusion_matrix": {
+          "sleep_habits": {
+            "sleep_habits": 4,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "nutrition_feeding": 0,
+            "learning_education": 0,
+            "behavior_psychology": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "parent_guidance": {
+            "unknown": 3,
+            "learning_education": 1,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "nutrition_feeding": 0,
+            "behavior_psychology": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "social_skills": {
+            "social_skills": 4,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "nutrition_feeding": 0,
+            "learning_education": 0,
+            "behavior_psychology": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "nutrition_feeding": {
+            "nutrition_feeding": 3,
+            "unknown": 1,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "learning_education": 0,
+            "behavior_psychology": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "learning_education": {
+            "learning_education": 4,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "nutrition_feeding": 0,
+            "behavior_psychology": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "behavior_psychology": {
+            "behavior_psychology": 3,
+            "parent_guidance": 1,
+            "sleep_habits": 0,
+            "social_skills": 0,
+            "nutrition_feeding": 0,
+            "learning_education": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "growth_development": {
+            "growth_development": 2,
+            "behavior_psychology": 1,
+            "nutrition_feeding": 1,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "learning_education": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "safety_prevention": {
+            "behavior_psychology": 1,
+            "safety_prevention": 3,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "nutrition_feeding": 0,
+            "learning_education": 0,
+            "growth_development": 0,
+            "emergency_child": 0,
+            "puberty_changes": 0
+          },
+          "emergency_child": {
+            "behavior_psychology": 1,
+            "nutrition_feeding": 2,
+            "emergency_child": 2,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "learning_education": 0,
+            "growth_development": 0,
+            "safety_prevention": 0,
+            "puberty_changes": 0
+          },
+          "puberty_changes": {
+            "puberty_changes": 2,
+            "behavior_psychology": 1,
+            "growth_development": 1,
+            "sleep_habits": 0,
+            "parent_guidance": 0,
+            "social_skills": 0,
+            "nutrition_feeding": 0,
+            "learning_education": 0,
+            "safety_prevention": 0,
+            "emergency_child": 0
+          }
+        },
+        "evaluation_time": "2025-08-19T17:06:27.367786"
+      },
+      "optimization_result": {
+        "best_accuracy": 0.6585365853658537,
+        "best_patterns": {
+          "growth_development": [
+            "身高|体重|发育|成长|长个|增重|发育迟缓|生长曲线",
+            "里程碑|发展指标|运动能力|精细动作|大运动",
+            "牙齿|出牙|换牙|乳牙|恒牙",
+            "第二性征",
+            "正常吗"
+          ],
+          "nutrition_feeding": [
+            "喂养|营养|辅食|奶粉|母乳|断奶",
+            "挑食|偏食|厌食|食欲|饮食习惯",
+            "维生素|钙|铁|锌|营养素|营养不良",
+            "过敏|食物过敏|乳糖不耐受"
+          ],
+          "behavior_psychology": [
+            "行为|脾气|情绪|哭闹|发脾气|任性",
+            "心理|焦虑|恐惧|害怕|紧张|压力",
+            "自信|自尊|性格|内向|外向",
+            "注意力|专注力|多动|冲动|ADHD",
+            "正常吗|怎么办|是多动症吗"
+          ],
+          "safety_prevention": [
+            "安全|危险|预防|保护|意外|伤害",
+            "疫苗|接种|免疫|预防针",
+            "中毒|误食|烫伤|摔伤|外伤",
+            "网络安全|陌生人|拐骗|性教育"
+          ],
+          "learning_education": [
+            "学习|功课|作业|成绩|考试|不爱学习",
+            "阅读|识字|数学|语言|表达能力|阅读兴趣",
+            "兴趣|爱好|才艺|特长|天赋|兴趣班",
+            "学校|老师|同学|适应|入学|新学校"
+          ],
+          "sleep_habits": [
+            "睡眠|睡觉|失眠|入睡|睡不着",
+            "作息|睡眠时间|早睡|晚睡|熬夜",
+            "噩梦|夜惊|梦游|打鼾|磨牙",
+            "午睡|睡眠质量|睡眠环境"
+          ],
+          "social_skills": [
+            "社交|交友|朋友|同伴|合作|分享",
+            "礼貌|礼仪|规则|纪律|玩具",
+            "沟通|表达|倾听|理解|共情|与人交往",
+            "团队|集体|领导力|协作|没有朋友|帮助他"
+          ],
+          "puberty_changes": [
+            "青春期|叛逆|独立|自主|隐私|月经|变声",
+            "身体变化|生理变化|心理变化|第二性征",
+            "异性|恋爱|早恋|性教育|性知识",
+            "价值观|人生观|理想|目标|沟通"
+          ],
+          "parent_guidance": [
+            "家长|父母|育儿|管教|亲子关系|家庭教育",
+            "犯错.*教育|教育方法|沟通技巧",
+            "奖励|惩罚|规矩|界限|原则|平衡.*工作|工作.*陪伴",
+            "陪伴|关爱|理解|支持|鼓励|建立.*亲子"
+          ],
+          "emergency_child": [
+            "紧急|急救|发烧|高热|抽搐|39度|高烧",
+            "呼吸困难|窒息|中毒|过敏反应|很急",
+            "外伤|出血|骨折|烧伤|烫伤|摔倒|头部",
+            "意识不清|昏迷|休克|严重|误食|药片",
+            "很严重|很急"
+          ]
+        },
+        "optimization_history": [
+          {
+            "iteration": 1,
+            "accuracy": 0.6585365853658537,
+            "patterns": {
+              "growth_development": [
+                "身高|体重|发育|成长|长个|增重|发育迟缓|生长曲线",
+                "里程碑|发展指标|运动能力|精细动作|大运动",
+                "牙齿|出牙|换牙|乳牙|恒牙",
+                "第二性征",
+                "正常吗"
+              ],
+              "nutrition_feeding": [
+                "喂养|营养|辅食|奶粉|母乳|断奶",
+                "挑食|偏食|厌食|食欲|饮食习惯",
+                "维生素|钙|铁|锌|营养素|营养不良",
+                "过敏|食物过敏|乳糖不耐受"
+              ],
+              "behavior_psychology": [
+                "行为|脾气|情绪|哭闹|发脾气|任性",
+                "心理|焦虑|恐惧|害怕|紧张|压力",
+                "自信|自尊|性格|内向|外向",
+                "注意力|专注力|多动|冲动|ADHD",
+                "正常吗|怎么办|是多动症吗"
+              ],
+              "safety_prevention": [
+                "安全|危险|预防|保护|意外|伤害",
+                "疫苗|接种|免疫|预防针",
+                "中毒|误食|烫伤|摔伤|外伤",
+                "网络安全|陌生人|拐骗|性教育"
+              ],
+              "learning_education": [
+                "学习|功课|作业|成绩|考试|不爱学习",
+                "阅读|识字|数学|语言|表达能力|阅读兴趣",
+                "兴趣|爱好|才艺|特长|天赋|兴趣班",
+                "学校|老师|同学|适应|入学|新学校"
+              ],
+              "sleep_habits": [
+                "睡眠|睡觉|失眠|入睡|睡不着",
+                "作息|睡眠时间|早睡|晚睡|熬夜",
+                "噩梦|夜惊|梦游|打鼾|磨牙",
+                "午睡|睡眠质量|睡眠环境"
+              ],
+              "social_skills": [
+                "社交|交友|朋友|同伴|合作|分享",
+                "礼貌|礼仪|规则|纪律|玩具",
+                "沟通|表达|倾听|理解|共情|与人交往",
+                "团队|集体|领导力|协作|没有朋友|帮助他"
+              ],
+              "puberty_changes": [
+                "青春期|叛逆|独立|自主|隐私|月经|变声",
+                "身体变化|生理变化|心理变化|第二性征",
+                "异性|恋爱|早恋|性教育|性知识",
+                "价值观|人生观|理想|目标|沟通"
+              ],
+              "parent_guidance": [
+                "家长|父母|育儿|管教|亲子关系|家庭教育",
+                "犯错.*教育|教育方法|沟通技巧",
+                "奖励|惩罚|规矩|界限|原则|平衡.*工作|工作.*陪伴",
+                "陪伴|关爱|理解|支持|鼓励|建立.*亲子"
+              ],
+              "emergency_child": [
+                "紧急|急救|发烧|高热|抽搐|39度|高烧",
+                "呼吸困难|窒息|中毒|过敏反应|很急",
+                "外伤|出血|骨折|烧伤|烫伤|摔倒|头部",
+                "意识不清|昏迷|休克|严重|误食|药片",
+                "很严重|很急"
+              ]
+            },
+            "evaluation": {
+              "overall_accuracy": 0.6585365853658537,
+              "average_confidence": 0.2546341463414634,
+              "total_samples": 41,
+              "correct_predictions": 27,
+              "intent_stats": {
+                "sleep_habits": {
+                  "total": 4,
+                  "correct": 4,
+                  "predictions": [
+                    {
+                      "text": "宝宝睡觉环境怎么布置？",
+                      "predicted": "sleep_habits",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子总是做噩梦，怎么缓解？",
+                      "predicted": "sleep_habits",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子入睡困难，总是翻来覆去？",
+                      "predicted": "sleep_habits",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子睡觉要不要开夜灯？",
+                      "predicted": "sleep_habits",
+                      "confidence": 0.25,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 1.0,
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1_score": 1.0
+                },
+                "parent_guidance": {
+                  "total": 4,
+                  "correct": 0,
+                  "predictions": [
+                    {
+                      "text": "怎么让孩子信任我？",
+                      "predicted": "unknown",
+                      "confidence": 0.0,
+                      "correct": false
+                    },
+                    {
+                      "text": "怎么支持孩子的兴趣爱好？",
+                      "predicted": "learning_education",
+                      "confidence": 0.25,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子不听话可以打吗？",
+                      "predicted": "unknown",
+                      "confidence": 0.0,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子总是和我对着干？",
+                      "predicted": "unknown",
+                      "confidence": 0.0,
+                      "correct": false
+                    }
+                  ],
+                  "accuracy": 0.0,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1_score": 0.0
+                },
+                "social_skills": {
+                  "total": 4,
+                  "correct": 4,
+                  "predictions": [
+                    {
+                      "text": "怎么教孩子与人交往？",
+                      "predicted": "social_skills",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "如何教孩子懂礼貌？",
+                      "predicted": "social_skills",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "如何提高孩子的领导力？",
+                      "predicted": "social_skills",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "如何提高孩子的社交能力？",
+                      "predicted": "social_skills",
+                      "confidence": 0.3,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 1.0,
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1_score": 1.0
+                },
+                "nutrition_feeding": {
+                  "total": 4,
+                  "correct": 3,
+                  "predictions": [
+                    {
+                      "text": "孩子缺钙需要补充钙片吗？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝可以吃大人的饭菜吗？",
+                      "predicted": "unknown",
+                      "confidence": 0.0,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子对鸡蛋过敏，怎么补充蛋白质？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子挑食不爱吃蔬菜怎么办？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.3,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.75,
+                  "precision": 0.5,
+                  "recall": 0.75,
+                  "f1_score": 0.6
+                },
+                "learning_education": {
+                  "total": 4,
+                  "correct": 4,
+                  "predictions": [
+                    {
+                      "text": "孩子数学成绩不好，怎么提高？",
+                      "predicted": "learning_education",
+                      "confidence": 0.6,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子学习没有动力，怎么激发？",
+                      "predicted": "learning_education",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子在学校被欺负了怎么办？",
+                      "predicted": "learning_education",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝对什么都不感兴趣怎么办？",
+                      "predicted": "learning_education",
+                      "confidence": 0.3,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 1.0,
+                  "precision": 0.8,
+                  "recall": 1.0,
+                  "f1_score": 0.888888888888889
+                },
+                "behavior_psychology": {
+                  "total": 4,
+                  "correct": 3,
+                  "predictions": [
+                    {
+                      "text": "孩子有攻击性行为，怎么纠正？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.2,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子有强迫行为，需要看医生吗？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.2,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝自信心不足，怎么鼓励？",
+                      "predicted": "parent_guidance",
+                      "confidence": 0.25,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子总是发脾气哭闹怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.4,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.75,
+                  "precision": 0.42857142857142855,
+                  "recall": 0.75,
+                  "f1_score": 0.5454545454545454
+                },
+                "growth_development": {
+                  "total": 4,
+                  "correct": 2,
+                  "predictions": [
+                    {
+                      "text": "3岁孩子体重偏轻，怎么办？",
+                      "predicted": "growth_development",
+                      "confidence": 0.2,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝长牙期间总是哭闹怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.4,
+                      "correct": false
+                    },
+                    {
+                      "text": "青春期孩子长高很快，需要补充营养吗？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.25,
+                      "correct": false
+                    },
+                    {
+                      "text": "宝宝体重增长太快，会不会有问题？",
+                      "predicted": "growth_development",
+                      "confidence": 0.2,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.5,
+                  "precision": 0.6666666666666666,
+                  "recall": 0.5,
+                  "f1_score": 0.5714285714285715
+                },
+                "safety_prevention": {
+                  "total": 4,
+                  "correct": 3,
+                  "predictions": [
+                    {
+                      "text": "孩子走失了怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.2,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子疫苗接种时间表是什么？",
+                      "predicted": "safety_prevention",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝学走路怎么防止摔伤？",
+                      "predicted": "safety_prevention",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "如何教孩子保护自己？",
+                      "predicted": "safety_prevention",
+                      "confidence": 0.25,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.75,
+                  "precision": 1.0,
+                  "recall": 0.75,
+                  "f1_score": 0.8571428571428571
+                },
+                "emergency_child": {
+                  "total": 5,
+                  "correct": 2,
+                  "predictions": [
+                    {
+                      "text": "孩子哮喘发作了怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.2,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子误食了大量维生素？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.25,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子过敏反应很严重！",
+                      "predicted": "emergency_child",
+                      "confidence": 0.6,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝发烧不退，需要去医院吗？",
+                      "predicted": "emergency_child",
+                      "confidence": 0.2,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝过敏性休克怎么办？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.25,
+                      "correct": false
+                    }
+                  ],
+                  "accuracy": 0.4,
+                  "precision": 1.0,
+                  "recall": 0.4,
+                  "f1_score": 0.5714285714285715
+                },
+                "puberty_changes": {
+                  "total": 4,
+                  "correct": 2,
+                  "predictions": [
+                    {
+                      "text": "孩子青春期长痘痘怎么办？",
+                      "predicted": "puberty_changes",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子对未来很迷茫怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.24,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子身体发育和同龄人不同步？",
+                      "predicted": "growth_development",
+                      "confidence": 0.2,
+                      "correct": false
+                    },
+                    {
+                      "text": "青春期孩子自尊心很强？",
+                      "predicted": "puberty_changes",
+                      "confidence": 0.3,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.5,
+                  "precision": 1.0,
+                  "recall": 0.5,
+                  "f1_score": 0.6666666666666666
+                }
+              },
+              "confusion_matrix": {
+                "sleep_habits": {
+                  "sleep_habits": 4,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "parent_guidance": {
+                  "unknown": 3,
+                  "learning_education": 1,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "social_skills": {
+                  "social_skills": 4,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "nutrition_feeding": {
+                  "nutrition_feeding": 3,
+                  "unknown": 1,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "learning_education": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "learning_education": {
+                  "learning_education": 4,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "behavior_psychology": {
+                  "behavior_psychology": 3,
+                  "parent_guidance": 1,
+                  "sleep_habits": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "growth_development": {
+                  "growth_development": 2,
+                  "behavior_psychology": 1,
+                  "nutrition_feeding": 1,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "learning_education": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "safety_prevention": {
+                  "behavior_psychology": 1,
+                  "safety_prevention": 3,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "growth_development": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "emergency_child": {
+                  "behavior_psychology": 1,
+                  "nutrition_feeding": 2,
+                  "emergency_child": 2,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "learning_education": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "puberty_changes": 0
+                },
+                "puberty_changes": {
+                  "puberty_changes": 2,
+                  "behavior_psychology": 1,
+                  "growth_development": 1,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0
+                }
+              },
+              "evaluation_time": "2025-08-19T17:06:27.349032"
+            }
+          },
+          {
+            "iteration": 2,
+            "accuracy": 0.6585365853658537,
+            "patterns": {
+              "growth_development": [
+                "身高|体重|发育|成长|长个|增重|发育迟缓|生长曲线",
+                "里程碑|发展指标|运动能力|精细动作|大运动",
+                "牙齿|出牙|换牙|乳牙|恒牙",
+                "第二性征",
+                "正常吗"
+              ],
+              "nutrition_feeding": [
+                "喂养|营养|辅食|奶粉|母乳|断奶",
+                "挑食|偏食|厌食|食欲|饮食习惯",
+                "维生素|钙|铁|锌|营养素|营养不良",
+                "过敏|食物过敏|乳糖不耐受"
+              ],
+              "behavior_psychology": [
+                "行为|脾气|情绪|哭闹|发脾气|任性",
+                "心理|焦虑|恐惧|害怕|紧张|压力",
+                "自信|自尊|性格|内向|外向",
+                "注意力|专注力|多动|冲动|ADHD",
+                "正常吗|怎么办|是多动症吗"
+              ],
+              "safety_prevention": [
+                "安全|危险|预防|保护|意外|伤害",
+                "疫苗|接种|免疫|预防针",
+                "中毒|误食|烫伤|摔伤|外伤",
+                "网络安全|陌生人|拐骗|性教育"
+              ],
+              "learning_education": [
+                "学习|功课|作业|成绩|考试|不爱学习",
+                "阅读|识字|数学|语言|表达能力|阅读兴趣",
+                "兴趣|爱好|才艺|特长|天赋|兴趣班",
+                "学校|老师|同学|适应|入学|新学校"
+              ],
+              "sleep_habits": [
+                "睡眠|睡觉|失眠|入睡|睡不着",
+                "作息|睡眠时间|早睡|晚睡|熬夜",
+                "噩梦|夜惊|梦游|打鼾|磨牙",
+                "午睡|睡眠质量|睡眠环境"
+              ],
+              "social_skills": [
+                "社交|交友|朋友|同伴|合作|分享",
+                "礼貌|礼仪|规则|纪律|玩具",
+                "沟通|表达|倾听|理解|共情|与人交往",
+                "团队|集体|领导力|协作|没有朋友|帮助他"
+              ],
+              "puberty_changes": [
+                "青春期|叛逆|独立|自主|隐私|月经|变声",
+                "身体变化|生理变化|心理变化|第二性征",
+                "异性|恋爱|早恋|性教育|性知识",
+                "价值观|人生观|理想|目标|沟通"
+              ],
+              "parent_guidance": [
+                "家长|父母|育儿|管教|亲子关系|家庭教育",
+                "犯错.*教育|教育方法|沟通技巧",
+                "奖励|惩罚|规矩|界限|原则|平衡.*工作|工作.*陪伴",
+                "陪伴|关爱|理解|支持|鼓励|建立.*亲子"
+              ],
+              "emergency_child": [
+                "紧急|急救|发烧|高热|抽搐|39度|高烧",
+                "呼吸困难|窒息|中毒|过敏反应|很急",
+                "外伤|出血|骨折|烧伤|烫伤|摔倒|头部",
+                "意识不清|昏迷|休克|严重|误食|药片",
+                "很严重|很急"
+              ]
+            },
+            "evaluation": {
+              "overall_accuracy": 0.6585365853658537,
+              "average_confidence": 0.2546341463414634,
+              "total_samples": 41,
+              "correct_predictions": 27,
+              "intent_stats": {
+                "sleep_habits": {
+                  "total": 4,
+                  "correct": 4,
+                  "predictions": [
+                    {
+                      "text": "宝宝睡觉环境怎么布置？",
+                      "predicted": "sleep_habits",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子总是做噩梦，怎么缓解？",
+                      "predicted": "sleep_habits",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子入睡困难，总是翻来覆去？",
+                      "predicted": "sleep_habits",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子睡觉要不要开夜灯？",
+                      "predicted": "sleep_habits",
+                      "confidence": 0.25,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 1.0,
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1_score": 1.0
+                },
+                "parent_guidance": {
+                  "total": 4,
+                  "correct": 0,
+                  "predictions": [
+                    {
+                      "text": "怎么让孩子信任我？",
+                      "predicted": "unknown",
+                      "confidence": 0.0,
+                      "correct": false
+                    },
+                    {
+                      "text": "怎么支持孩子的兴趣爱好？",
+                      "predicted": "learning_education",
+                      "confidence": 0.25,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子不听话可以打吗？",
+                      "predicted": "unknown",
+                      "confidence": 0.0,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子总是和我对着干？",
+                      "predicted": "unknown",
+                      "confidence": 0.0,
+                      "correct": false
+                    }
+                  ],
+                  "accuracy": 0.0,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1_score": 0.0
+                },
+                "social_skills": {
+                  "total": 4,
+                  "correct": 4,
+                  "predictions": [
+                    {
+                      "text": "怎么教孩子与人交往？",
+                      "predicted": "social_skills",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "如何教孩子懂礼貌？",
+                      "predicted": "social_skills",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "如何提高孩子的领导力？",
+                      "predicted": "social_skills",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "如何提高孩子的社交能力？",
+                      "predicted": "social_skills",
+                      "confidence": 0.3,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 1.0,
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1_score": 1.0
+                },
+                "nutrition_feeding": {
+                  "total": 4,
+                  "correct": 3,
+                  "predictions": [
+                    {
+                      "text": "孩子缺钙需要补充钙片吗？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝可以吃大人的饭菜吗？",
+                      "predicted": "unknown",
+                      "confidence": 0.0,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子对鸡蛋过敏，怎么补充蛋白质？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子挑食不爱吃蔬菜怎么办？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.3,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.75,
+                  "precision": 0.5,
+                  "recall": 0.75,
+                  "f1_score": 0.6
+                },
+                "learning_education": {
+                  "total": 4,
+                  "correct": 4,
+                  "predictions": [
+                    {
+                      "text": "孩子数学成绩不好，怎么提高？",
+                      "predicted": "learning_education",
+                      "confidence": 0.6,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子学习没有动力，怎么激发？",
+                      "predicted": "learning_education",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子在学校被欺负了怎么办？",
+                      "predicted": "learning_education",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝对什么都不感兴趣怎么办？",
+                      "predicted": "learning_education",
+                      "confidence": 0.3,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 1.0,
+                  "precision": 0.8,
+                  "recall": 1.0,
+                  "f1_score": 0.888888888888889
+                },
+                "behavior_psychology": {
+                  "total": 4,
+                  "correct": 3,
+                  "predictions": [
+                    {
+                      "text": "孩子有攻击性行为，怎么纠正？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.2,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子有强迫行为，需要看医生吗？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.2,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝自信心不足，怎么鼓励？",
+                      "predicted": "parent_guidance",
+                      "confidence": 0.25,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子总是发脾气哭闹怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.4,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.75,
+                  "precision": 0.42857142857142855,
+                  "recall": 0.75,
+                  "f1_score": 0.5454545454545454
+                },
+                "growth_development": {
+                  "total": 4,
+                  "correct": 2,
+                  "predictions": [
+                    {
+                      "text": "3岁孩子体重偏轻，怎么办？",
+                      "predicted": "growth_development",
+                      "confidence": 0.2,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝长牙期间总是哭闹怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.4,
+                      "correct": false
+                    },
+                    {
+                      "text": "青春期孩子长高很快，需要补充营养吗？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.25,
+                      "correct": false
+                    },
+                    {
+                      "text": "宝宝体重增长太快，会不会有问题？",
+                      "predicted": "growth_development",
+                      "confidence": 0.2,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.5,
+                  "precision": 0.6666666666666666,
+                  "recall": 0.5,
+                  "f1_score": 0.5714285714285715
+                },
+                "safety_prevention": {
+                  "total": 4,
+                  "correct": 3,
+                  "predictions": [
+                    {
+                      "text": "孩子走失了怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.2,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子疫苗接种时间表是什么？",
+                      "predicted": "safety_prevention",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝学走路怎么防止摔伤？",
+                      "predicted": "safety_prevention",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "如何教孩子保护自己？",
+                      "predicted": "safety_prevention",
+                      "confidence": 0.25,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.75,
+                  "precision": 1.0,
+                  "recall": 0.75,
+                  "f1_score": 0.8571428571428571
+                },
+                "emergency_child": {
+                  "total": 5,
+                  "correct": 2,
+                  "predictions": [
+                    {
+                      "text": "孩子哮喘发作了怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.2,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子误食了大量维生素？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.25,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子过敏反应很严重！",
+                      "predicted": "emergency_child",
+                      "confidence": 0.6,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝发烧不退，需要去医院吗？",
+                      "predicted": "emergency_child",
+                      "confidence": 0.2,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝过敏性休克怎么办？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.25,
+                      "correct": false
+                    }
+                  ],
+                  "accuracy": 0.4,
+                  "precision": 1.0,
+                  "recall": 0.4,
+                  "f1_score": 0.5714285714285715
+                },
+                "puberty_changes": {
+                  "total": 4,
+                  "correct": 2,
+                  "predictions": [
+                    {
+                      "text": "孩子青春期长痘痘怎么办？",
+                      "predicted": "puberty_changes",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子对未来很迷茫怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.24,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子身体发育和同龄人不同步？",
+                      "predicted": "growth_development",
+                      "confidence": 0.2,
+                      "correct": false
+                    },
+                    {
+                      "text": "青春期孩子自尊心很强？",
+                      "predicted": "puberty_changes",
+                      "confidence": 0.3,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.5,
+                  "precision": 1.0,
+                  "recall": 0.5,
+                  "f1_score": 0.6666666666666666
+                }
+              },
+              "confusion_matrix": {
+                "sleep_habits": {
+                  "sleep_habits": 4,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "parent_guidance": {
+                  "unknown": 3,
+                  "learning_education": 1,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "social_skills": {
+                  "social_skills": 4,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "nutrition_feeding": {
+                  "nutrition_feeding": 3,
+                  "unknown": 1,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "learning_education": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "learning_education": {
+                  "learning_education": 4,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "behavior_psychology": {
+                  "behavior_psychology": 3,
+                  "parent_guidance": 1,
+                  "sleep_habits": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "growth_development": {
+                  "growth_development": 2,
+                  "behavior_psychology": 1,
+                  "nutrition_feeding": 1,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "learning_education": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "safety_prevention": {
+                  "behavior_psychology": 1,
+                  "safety_prevention": 3,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "growth_development": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "emergency_child": {
+                  "behavior_psychology": 1,
+                  "nutrition_feeding": 2,
+                  "emergency_child": 2,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "learning_education": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "puberty_changes": 0
+                },
+                "puberty_changes": {
+                  "puberty_changes": 2,
+                  "behavior_psychology": 1,
+                  "growth_development": 1,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0
+                }
+              },
+              "evaluation_time": "2025-08-19T17:06:27.352319"
+            }
+          },
+          {
+            "iteration": 3,
+            "accuracy": 0.6585365853658537,
+            "patterns": {
+              "growth_development": [
+                "身高|体重|发育|成长|长个|增重|发育迟缓|生长曲线",
+                "里程碑|发展指标|运动能力|精细动作|大运动",
+                "牙齿|出牙|换牙|乳牙|恒牙",
+                "第二性征",
+                "正常吗"
+              ],
+              "nutrition_feeding": [
+                "喂养|营养|辅食|奶粉|母乳|断奶",
+                "挑食|偏食|厌食|食欲|饮食习惯",
+                "维生素|钙|铁|锌|营养素|营养不良",
+                "过敏|食物过敏|乳糖不耐受"
+              ],
+              "behavior_psychology": [
+                "行为|脾气|情绪|哭闹|发脾气|任性",
+                "心理|焦虑|恐惧|害怕|紧张|压力",
+                "自信|自尊|性格|内向|外向",
+                "注意力|专注力|多动|冲动|ADHD",
+                "正常吗|怎么办|是多动症吗"
+              ],
+              "safety_prevention": [
+                "安全|危险|预防|保护|意外|伤害",
+                "疫苗|接种|免疫|预防针",
+                "中毒|误食|烫伤|摔伤|外伤",
+                "网络安全|陌生人|拐骗|性教育"
+              ],
+              "learning_education": [
+                "学习|功课|作业|成绩|考试|不爱学习",
+                "阅读|识字|数学|语言|表达能力|阅读兴趣",
+                "兴趣|爱好|才艺|特长|天赋|兴趣班",
+                "学校|老师|同学|适应|入学|新学校"
+              ],
+              "sleep_habits": [
+                "睡眠|睡觉|失眠|入睡|睡不着",
+                "作息|睡眠时间|早睡|晚睡|熬夜",
+                "噩梦|夜惊|梦游|打鼾|磨牙",
+                "午睡|睡眠质量|睡眠环境"
+              ],
+              "social_skills": [
+                "社交|交友|朋友|同伴|合作|分享",
+                "礼貌|礼仪|规则|纪律|玩具",
+                "沟通|表达|倾听|理解|共情|与人交往",
+                "团队|集体|领导力|协作|没有朋友|帮助他"
+              ],
+              "puberty_changes": [
+                "青春期|叛逆|独立|自主|隐私|月经|变声",
+                "身体变化|生理变化|心理变化|第二性征",
+                "异性|恋爱|早恋|性教育|性知识",
+                "价值观|人生观|理想|目标|沟通"
+              ],
+              "parent_guidance": [
+                "家长|父母|育儿|管教|亲子关系|家庭教育",
+                "犯错.*教育|教育方法|沟通技巧",
+                "奖励|惩罚|规矩|界限|原则|平衡.*工作|工作.*陪伴",
+                "陪伴|关爱|理解|支持|鼓励|建立.*亲子"
+              ],
+              "emergency_child": [
+                "紧急|急救|发烧|高热|抽搐|39度|高烧",
+                "呼吸困难|窒息|中毒|过敏反应|很急",
+                "外伤|出血|骨折|烧伤|烫伤|摔倒|头部",
+                "意识不清|昏迷|休克|严重|误食|药片",
+                "很严重|很急"
+              ]
+            },
+            "evaluation": {
+              "overall_accuracy": 0.6585365853658537,
+              "average_confidence": 0.2546341463414634,
+              "total_samples": 41,
+              "correct_predictions": 27,
+              "intent_stats": {
+                "sleep_habits": {
+                  "total": 4,
+                  "correct": 4,
+                  "predictions": [
+                    {
+                      "text": "宝宝睡觉环境怎么布置？",
+                      "predicted": "sleep_habits",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子总是做噩梦，怎么缓解？",
+                      "predicted": "sleep_habits",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子入睡困难，总是翻来覆去？",
+                      "predicted": "sleep_habits",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子睡觉要不要开夜灯？",
+                      "predicted": "sleep_habits",
+                      "confidence": 0.25,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 1.0,
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1_score": 1.0
+                },
+                "parent_guidance": {
+                  "total": 4,
+                  "correct": 0,
+                  "predictions": [
+                    {
+                      "text": "怎么让孩子信任我？",
+                      "predicted": "unknown",
+                      "confidence": 0.0,
+                      "correct": false
+                    },
+                    {
+                      "text": "怎么支持孩子的兴趣爱好？",
+                      "predicted": "learning_education",
+                      "confidence": 0.25,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子不听话可以打吗？",
+                      "predicted": "unknown",
+                      "confidence": 0.0,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子总是和我对着干？",
+                      "predicted": "unknown",
+                      "confidence": 0.0,
+                      "correct": false
+                    }
+                  ],
+                  "accuracy": 0.0,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1_score": 0.0
+                },
+                "social_skills": {
+                  "total": 4,
+                  "correct": 4,
+                  "predictions": [
+                    {
+                      "text": "怎么教孩子与人交往？",
+                      "predicted": "social_skills",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "如何教孩子懂礼貌？",
+                      "predicted": "social_skills",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "如何提高孩子的领导力？",
+                      "predicted": "social_skills",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "如何提高孩子的社交能力？",
+                      "predicted": "social_skills",
+                      "confidence": 0.3,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 1.0,
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1_score": 1.0
+                },
+                "nutrition_feeding": {
+                  "total": 4,
+                  "correct": 3,
+                  "predictions": [
+                    {
+                      "text": "孩子缺钙需要补充钙片吗？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝可以吃大人的饭菜吗？",
+                      "predicted": "unknown",
+                      "confidence": 0.0,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子对鸡蛋过敏，怎么补充蛋白质？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子挑食不爱吃蔬菜怎么办？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.3,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.75,
+                  "precision": 0.5,
+                  "recall": 0.75,
+                  "f1_score": 0.6
+                },
+                "learning_education": {
+                  "total": 4,
+                  "correct": 4,
+                  "predictions": [
+                    {
+                      "text": "孩子数学成绩不好，怎么提高？",
+                      "predicted": "learning_education",
+                      "confidence": 0.6,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子学习没有动力，怎么激发？",
+                      "predicted": "learning_education",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子在学校被欺负了怎么办？",
+                      "predicted": "learning_education",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝对什么都不感兴趣怎么办？",
+                      "predicted": "learning_education",
+                      "confidence": 0.3,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 1.0,
+                  "precision": 0.8,
+                  "recall": 1.0,
+                  "f1_score": 0.888888888888889
+                },
+                "behavior_psychology": {
+                  "total": 4,
+                  "correct": 3,
+                  "predictions": [
+                    {
+                      "text": "孩子有攻击性行为，怎么纠正？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.2,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子有强迫行为，需要看医生吗？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.2,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝自信心不足，怎么鼓励？",
+                      "predicted": "parent_guidance",
+                      "confidence": 0.25,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子总是发脾气哭闹怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.4,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.75,
+                  "precision": 0.42857142857142855,
+                  "recall": 0.75,
+                  "f1_score": 0.5454545454545454
+                },
+                "growth_development": {
+                  "total": 4,
+                  "correct": 2,
+                  "predictions": [
+                    {
+                      "text": "3岁孩子体重偏轻，怎么办？",
+                      "predicted": "growth_development",
+                      "confidence": 0.2,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝长牙期间总是哭闹怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.4,
+                      "correct": false
+                    },
+                    {
+                      "text": "青春期孩子长高很快，需要补充营养吗？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.25,
+                      "correct": false
+                    },
+                    {
+                      "text": "宝宝体重增长太快，会不会有问题？",
+                      "predicted": "growth_development",
+                      "confidence": 0.2,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.5,
+                  "precision": 0.6666666666666666,
+                  "recall": 0.5,
+                  "f1_score": 0.5714285714285715
+                },
+                "safety_prevention": {
+                  "total": 4,
+                  "correct": 3,
+                  "predictions": [
+                    {
+                      "text": "孩子走失了怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.2,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子疫苗接种时间表是什么？",
+                      "predicted": "safety_prevention",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝学走路怎么防止摔伤？",
+                      "predicted": "safety_prevention",
+                      "confidence": 0.25,
+                      "correct": true
+                    },
+                    {
+                      "text": "如何教孩子保护自己？",
+                      "predicted": "safety_prevention",
+                      "confidence": 0.25,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.75,
+                  "precision": 1.0,
+                  "recall": 0.75,
+                  "f1_score": 0.8571428571428571
+                },
+                "emergency_child": {
+                  "total": 5,
+                  "correct": 2,
+                  "predictions": [
+                    {
+                      "text": "孩子哮喘发作了怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.2,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子误食了大量维生素？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.25,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子过敏反应很严重！",
+                      "predicted": "emergency_child",
+                      "confidence": 0.6,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝发烧不退，需要去医院吗？",
+                      "predicted": "emergency_child",
+                      "confidence": 0.2,
+                      "correct": true
+                    },
+                    {
+                      "text": "宝宝过敏性休克怎么办？",
+                      "predicted": "nutrition_feeding",
+                      "confidence": 0.25,
+                      "correct": false
+                    }
+                  ],
+                  "accuracy": 0.4,
+                  "precision": 1.0,
+                  "recall": 0.4,
+                  "f1_score": 0.5714285714285715
+                },
+                "puberty_changes": {
+                  "total": 4,
+                  "correct": 2,
+                  "predictions": [
+                    {
+                      "text": "孩子青春期长痘痘怎么办？",
+                      "predicted": "puberty_changes",
+                      "confidence": 0.3,
+                      "correct": true
+                    },
+                    {
+                      "text": "孩子对未来很迷茫怎么办？",
+                      "predicted": "behavior_psychology",
+                      "confidence": 0.24,
+                      "correct": false
+                    },
+                    {
+                      "text": "孩子身体发育和同龄人不同步？",
+                      "predicted": "growth_development",
+                      "confidence": 0.2,
+                      "correct": false
+                    },
+                    {
+                      "text": "青春期孩子自尊心很强？",
+                      "predicted": "puberty_changes",
+                      "confidence": 0.3,
+                      "correct": true
+                    }
+                  ],
+                  "accuracy": 0.5,
+                  "precision": 1.0,
+                  "recall": 0.5,
+                  "f1_score": 0.6666666666666666
+                }
+              },
+              "confusion_matrix": {
+                "sleep_habits": {
+                  "sleep_habits": 4,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "parent_guidance": {
+                  "unknown": 3,
+                  "learning_education": 1,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "social_skills": {
+                  "social_skills": 4,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "nutrition_feeding": {
+                  "nutrition_feeding": 3,
+                  "unknown": 1,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "learning_education": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "learning_education": {
+                  "learning_education": 4,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "behavior_psychology": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "behavior_psychology": {
+                  "behavior_psychology": 3,
+                  "parent_guidance": 1,
+                  "sleep_habits": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "growth_development": {
+                  "growth_development": 2,
+                  "behavior_psychology": 1,
+                  "nutrition_feeding": 1,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "learning_education": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "safety_prevention": {
+                  "behavior_psychology": 1,
+                  "safety_prevention": 3,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "growth_development": 0,
+                  "emergency_child": 0,
+                  "puberty_changes": 0
+                },
+                "emergency_child": {
+                  "behavior_psychology": 1,
+                  "nutrition_feeding": 2,
+                  "emergency_child": 2,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "learning_education": 0,
+                  "growth_development": 0,
+                  "safety_prevention": 0,
+                  "puberty_changes": 0
+                },
+                "puberty_changes": {
+                  "puberty_changes": 2,
+                  "behavior_psychology": 1,
+                  "growth_development": 1,
+                  "sleep_habits": 0,
+                  "parent_guidance": 0,
+                  "social_skills": 0,
+                  "nutrition_feeding": 0,
+                  "learning_education": 0,
+                  "safety_prevention": 0,
+                  "emergency_child": 0
+                }
+              },
+              "evaluation_time": "2025-08-19T17:06:27.357363"
+            }
+          }
+        ],
+        "original_accuracy": 0.6585365853658537
+      }
+    }
+  ],
+  "saved_at": "2025-08-19T17:06:27.368251"
+}

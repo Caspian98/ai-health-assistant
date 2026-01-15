@@ -1,0 +1,137 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="jumbotron bg-primary text-white rounded p-5 mb-5">
+            <div class="container text-center">
+                <h1 class="display-4">
+                    <i class="fas fa-baby"></i> 儿童健康成长AI助手
+                </h1>
+                <p class="lead">为0-18岁儿童提供个性化健康成长指导</p>
+                <hr class="my-4 bg-white">
+                <p>基于年龄段特点，提供科学、实用的育儿建议</p>
+                <a class="btn btn-light btn-lg" href="{{ url_for('main.children_list') }}" role="button">
+                    <i class="fas fa-rocket"></i> 开始使用
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mb-5">
+    <div class="col-md-4 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="mb-3">
+                    <i class="fas fa-users fa-3x text-primary"></i>
+                </div>
+                <h5 class="card-title">儿童档案管理</h5>
+                <p class="card-text">创建和管理多个儿童档案，记录成长历程，获得个性化建议。</p>
+                <a href="{{ url_for('main.children_list') }}" class="btn btn-primary">
+                    <i class="fas fa-plus"></i> 管理档案
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="mb-3">
+                    <i class="fas fa-comments fa-3x text-success"></i>
+                </div>
+                <h5 class="card-title">智能健康咨询</h5>
+                <p class="card-text">基于年龄段特点，提供专业的健康成长建议和解决方案。</p>
+                <a href="{{ url_for('main.chat') }}" class="btn btn-success">
+                    <i class="fas fa-comment-dots"></i> 开始咨询
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="mb-3">
+                    <i class="fas fa-chart-line fa-3x text-info"></i>
+                </div>
+                <h5 class="card-title">进度跟踪</h5>
+                <p class="card-text">跟踪建议实施效果，记录孩子成长变化，调整指导策略。</p>
+                <a href="{{ url_for('main.progress') }}" class="btn btn-info">
+                    <i class="fas fa-chart-bar"></i> 查看进度
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mb-5">
+    <div class="col-12">
+        <h3 class="text-center mb-4">年龄段特色服务</h3>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card border-info">
+            <div class="card-header bg-info text-white">
+                <h5 class="mb-0">
+                    <i class="fas fa-baby"></i> 0-6岁 早期发展期
+                </h5>
+            </div>
+            <div class="card-body">
+                <ul class="list-unstyled">
+                    <li><i class="fas fa-check text-success"></i> 营养喂养指导</li>
+                    <li><i class="fas fa-check text-success"></i> 安全防护建议</li>
+                    <li><i class="fas fa-check text-success"></i> 发展里程碑跟踪</li>
+                    <li><i class="fas fa-check text-success"></i> 早期教育启蒙</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card border-success">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0">
+                    <i class="fas fa-child"></i> 6-12岁 学龄期
+                </h5>
+            </div>
+            <div class="card-body">
+                <ul class="list-unstyled">
+                    <li><i class="fas fa-check text-success"></i> 学习习惯培养</li>
+                    <li><i class="fas fa-check text-success"></i> 社交技能发展</li>
+                    <li><i class="fas fa-check text-success"></i> 情绪管理指导</li>
+                    <li><i class="fas fa-check text-success"></i> 身体发育关注</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card border-warning">
+            <div class="card-header bg-warning text-dark">
+                <h5 class="mb-0">
+                    <i class="fas fa-user-graduate"></i> 12-18岁 青春期
+                </h5>
+            </div>
+            <div class="card-body">
+                <ul class="list-unstyled">
+                    <li><i class="fas fa-check text-success"></i> 青春期变化应对</li>
+                    <li><i class="fas fa-check text-success"></i> 心理健康关注</li>
+                    <li><i class="fas fa-check text-success"></i> 独立性培养</li>
+                    <li><i class="fas fa-check text-success"></i> 未来规划指导</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-12">
+        <div class="alert alert-warning">
+            <h5 class="alert-heading">
+                <i class="fas fa-exclamation-triangle"></i> 重要提醒
+            </h5>
+            <p class="mb-0">
+                本系统提供的建议仅供参考，不能替代专业医疗诊断和治疗。
+                如遇紧急情况或严重健康问题，请立即就医或拨打急救电话。
+            </p>
+        </div>
+    </div>
+</div>
+{% endblock %}
