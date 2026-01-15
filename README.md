@@ -10,53 +10,33 @@ AI Health Assistant 是一个基于人工智能的健康助手应用，旨在帮
 - 其他 ：Docker 支持 ( Dockerfile 、 docker-compose.yml )、环境配置 ( .env )、上传目录 ( uploads/ ) 用于存储用户文件（如 PDF、JPEG）。
 
 ## 目录结构
-/Users/chengxiaoqi/WeChatProjects/ai-health-assistant/
-├── .gitignore
-├── Dockerfile
-├── README.md
-├── backend/
-│   ├── .env
-│   ├── .env.example
-│   ├── app.py
-│   ├── create_enhanced_training_data.py
-│   ├── create_enhanced_training_data_v2.py
-│   ├── create_training_data.py
-│   ├── data_collector.py
-│   ├── enhanced_intent_model.py
-│   ├── enhanced_training_data.csv
-│   ├── enhanced_training_data_v2.csv
-│   ├── init_db.py
-│   ├── intent_recognition.py
-│   ├── logging_config.py
-│   ├── models/
-│   │   ├── enhanced_intent_model.pkl
-│   │   ├── intent_model.pkl
-│   │   └── intent_vectorizer.pkl
-│   ├── prompts/
-│   │   ├── prompt_manager.py
-│   │   └── templates/
-│   ├── requirements.txt
-│   ├── schema.sql
-│   ├── test_ocr.py
-│   ├── train_intent_model.py
-│   ├── training_data.csv
-│   ├── uploads/ (用户上传文件目录)
-│   └── venv/ (虚拟环境)
-├── backup/
-├── database/
-│   ├── health_assistant.db
-├── docker-compose.yml
-├── enhanced_training_data_v2.csv
-├── frontend/
-│   ├── images/
-│   ├── index.html
-│   ├── script.js
-│   └── style.css
-├── logs/
-│   └── prompt_evaluation.log
-├── models/
-│   └── enhanced_intent_model.pkl
-└── uploads/ (额外上传目录)
+├── app/                          # 应用主目录
+│   ├── __init__.py              # 应用初始化
+│   ├── config.py                # 配置文件
+│   ├── database.py              # 数据库管理
+│   ├── schema.sql               # 数据库架构
+│   ├── models/                  # 数据模型
+│   │   ├── __init__.py
+│   │   ├── base.py              # 基础模型类
+│   │   ├── child.py             # 儿童档案模型
+│   │   ├── growth_record.py     # 成长记录模型
+│   │   └── progress_tracking.py # 进度跟踪模型
+│   ├── repositories/            # 数据访问层
+│   │   ├── __init__.py
+│   │   ├── base_repository.py   # 基础数据访问类
+│   │   ├── child_repository.py  # 儿童档案数据访问
+│   │   ├── growth_record_repository.py # 成长记录数据访问
+│   │   └── progress_tracking_repository.py # 进度跟踪数据访问
+│   └── api/                     # API接口
+│       ├── __init__.py
+│       ├── children.py          # 儿童档案API
+│       └── health.py            # 健康检查API
+├── run.py                       # 应用启动文件
+├── requirements.txt             # 依赖包列表
+├── test_basic.py               # 基础功能测试
+├── design.md                   # 设计文档
+├── requirements.md             # 需求文档
+└── tasks.md                    # 任务列表
 
 ## 安装指南
 1. 克隆仓库 ：
